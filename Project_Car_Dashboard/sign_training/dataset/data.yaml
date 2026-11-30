@@ -1,0 +1,23 @@
+path: C:/Users/Keam5/Desktop/college apps/Grad Project/Grad2/Project_Car_Dashboard/sign_training/dataset
+train: images/train
+val: images/val
+names:
+  0: stop_sign
+  1: red_light
+  2: yellow_light
+  3: green_light
+  4: bump_sign
+  5: parking_area
+  6: speed limit 10
+  7: speed limit 20
+  8: speed limit 30
+  9: speed limit 40
+  10: speed limit 50
+  11: speed limit 60
+  12: speed limit 70
+  13: speed limit 80
+  14: speed limit 90
+  15: speed limit 100
+  16: speed limit 110
+  17: speed limit 120
+  18: speed limit 130

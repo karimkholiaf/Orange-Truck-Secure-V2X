@@ -1,0 +1,3222 @@
+[
+  {
+    "file": "0000.jpg",
+    "at": 1794150671.7881784,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0001.jpg",
+    "at": 1794150671.9268777,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0002.jpg",
+    "at": 1794150672.0711243,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0003.jpg",
+    "at": 1794150672.2109423,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0004.jpg",
+    "at": 1794150672.3426554,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0005.jpg",
+    "at": 1794150672.4499428,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0006.jpg",
+    "at": 1794150672.550477,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0007.jpg",
+    "at": 1794150672.6941383,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0008.jpg",
+    "at": 1794150672.8226712,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0009.jpg",
+    "at": 1794150672.9635062,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0010.jpg",
+    "at": 1794150673.0902812,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0011.jpg",
+    "at": 1794150673.2326722,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0012.jpg",
+    "at": 1794150673.357578,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0013.jpg",
+    "at": 1794150673.5020244,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.3
+  },
+  {
+    "file": "0014.jpg",
+    "at": 1794150673.647151,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0015.jpg",
+    "at": 1794150673.7524223,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0016.jpg",
+    "at": 1794150673.85516,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0017.jpg",
+    "at": 1794150674.1144302,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0018.jpg",
+    "at": 1794150674.2165577,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0019.jpg",
+    "at": 1794150674.3525043,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0020.jpg",
+    "at": 1794150674.47767,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0021.jpg",
+    "at": 1794150674.6191885,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0022.jpg",
+    "at": 1794150674.7667446,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0023.jpg",
+    "at": 1794150674.8992069,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0024.jpg",
+    "at": 1794150675.0411577,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0025.jpg",
+    "at": 1794150675.185923,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0026.jpg",
+    "at": 1794150675.3325427,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0027.jpg",
+    "at": 1794150675.4647331,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0028.jpg",
+    "at": 1794150675.5945904,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0029.jpg",
+    "at": 1794150675.8165252,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0030.jpg",
+    "at": 1794150675.9593856,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0031.jpg",
+    "at": 1794150676.1036866,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0032.jpg",
+    "at": 1794150676.2164943,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0033.jpg",
+    "at": 1794150676.3249552,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0034.jpg",
+    "at": 1794150676.4543262,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0035.jpg",
+    "at": 1794150676.5847936,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0036.jpg",
+    "at": 1794150676.7124405,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0037.jpg",
+    "at": 1794150676.8146367,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0038.jpg",
+    "at": 1794150676.9377632,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0039.jpg",
+    "at": 1794150677.0802584,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0040.jpg",
+    "at": 1794150677.1856563,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0041.jpg",
+    "at": 1794150677.3286595,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0042.jpg",
+    "at": 1794150677.4338312,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0043.jpg",
+    "at": 1794150677.5656168,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0044.jpg",
+    "at": 1794150677.6919713,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0045.jpg",
+    "at": 1794150677.8245885,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0046.jpg",
+    "at": 1794150677.9663436,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.5
+  },
+  {
+    "file": "0047.jpg",
+    "at": 1794150678.113702,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.5
+  },
+  {
+    "file": "0048.jpg",
+    "at": 1794150678.2589214,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.5
+  },
+  {
+    "file": "0049.jpg",
+    "at": 1794150678.4044478,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.5
+  },
+  {
+    "file": "0050.jpg",
+    "at": 1794150678.5221715,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.5
+  },
+  {
+    "file": "0051.jpg",
+    "at": 1794150678.7651389,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.5
+  },
+  {
+    "file": "0052.jpg",
+    "at": 1794150678.8935742,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0053.jpg",
+    "at": 1794150678.9995627,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0054.jpg",
+    "at": 1794150679.1238453,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0055.jpg",
+    "at": 1794150679.2280343,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0056.jpg",
+    "at": 1794150679.3541706,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0057.jpg",
+    "at": 1794150679.4589112,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0058.jpg",
+    "at": 1794150679.5631552,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0059.jpg",
+    "at": 1794150679.6836605,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0060.jpg",
+    "at": 1794150679.813648,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0061.jpg",
+    "at": 1794150679.9297729,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0062.jpg",
+    "at": 1794150680.076553,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0063.jpg",
+    "at": 1794150680.2105026,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0064.jpg",
+    "at": 1794150680.3454602,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0065.jpg",
+    "at": 1794150680.4625378,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0066.jpg",
+    "at": 1794150680.6912498,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0067.jpg",
+    "at": 1794150680.837714,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0068.jpg",
+    "at": 1794150680.9788828,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0069.jpg",
+    "at": 1794150681.1096232,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0070.jpg",
+    "at": 1794150681.2481403,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0071.jpg",
+    "at": 1794150681.3940125,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0072.jpg",
+    "at": 1794150681.511101,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0073.jpg",
+    "at": 1794150681.6317623,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0074.jpg",
+    "at": 1794150681.7605333,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0075.jpg",
+    "at": 1794150681.8743603,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0076.jpg",
+    "at": 1794150681.9837534,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0077.jpg",
+    "at": 1794150682.1035776,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0078.jpg",
+    "at": 1794150682.2212946,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0079.jpg",
+    "at": 1794150682.3375018,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0080.jpg",
+    "at": 1794150682.4566622,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0081.jpg",
+    "at": 1794150682.5748425,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0082.jpg",
+    "at": 1794150682.6768916,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0083.jpg",
+    "at": 1794150682.8113627,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.0
+  },
+  {
+    "file": "0084.jpg",
+    "at": 1794150682.9359615,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0085.jpg",
+    "at": 1794150683.0589056,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0086.jpg",
+    "at": 1794150683.166695,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0087.jpg",
+    "at": 1794150683.2721539,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0088.jpg",
+    "at": 1794150683.3897555,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0089.jpg",
+    "at": 1794150683.5054135,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0090.jpg",
+    "at": 1794150683.6110015,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0091.jpg",
+    "at": 1794150683.7156634,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0092.jpg",
+    "at": 1794150683.9195635,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0093.jpg",
+    "at": 1794150684.0586903,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0094.jpg",
+    "at": 1794150684.165665,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0095.jpg",
+    "at": 1794150684.2939112,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0096.jpg",
+    "at": 1794150684.435754,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0097.jpg",
+    "at": 1794150684.5593474,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0098.jpg",
+    "at": 1794150684.671236,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0099.jpg",
+    "at": 1794150684.7998734,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0100.jpg",
+    "at": 1794150684.9081552,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0101.jpg",
+    "at": 1794150685.0093148,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0102.jpg",
+    "at": 1794150685.1443472,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0103.jpg",
+    "at": 1794150685.363608,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0104.jpg",
+    "at": 1794150685.5021703,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0105.jpg",
+    "at": 1794150685.6268628,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0106.jpg",
+    "at": 1794150685.7438426,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0107.jpg",
+    "at": 1794150685.8592818,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0108.jpg",
+    "at": 1794150686.06661,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0109.jpg",
+    "at": 1794150686.2868793,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0110.jpg",
+    "at": 1794150686.4089768,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0111.jpg",
+    "at": 1794150686.5193543,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0112.jpg",
+    "at": 1794150686.6236227,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0113.jpg",
+    "at": 1794150686.7435122,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0114.jpg",
+    "at": 1794150686.8497617,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0115.jpg",
+    "at": 1794150686.9686065,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0116.jpg",
+    "at": 1794150687.0750523,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0117.jpg",
+    "at": 1794150687.1874697,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0118.jpg",
+    "at": 1794150687.301602,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0119.jpg",
+    "at": 1794150687.4054453,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0120.jpg",
+    "at": 1794150687.511325,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0121.jpg",
+    "at": 1794150687.6267788,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0122.jpg",
+    "at": 1794150687.7421567,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0123.jpg",
+    "at": 1794150687.8519561,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0124.jpg",
+    "at": 1794150687.9770837,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0125.jpg",
+    "at": 1794150688.0817733,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0126.jpg",
+    "at": 1794150688.1973379,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0127.jpg",
+    "at": 1794150688.319081,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0128.jpg",
+    "at": 1794150688.424228,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0129.jpg",
+    "at": 1794150688.5602553,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0130.jpg",
+    "at": 1794150688.6767662,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0131.jpg",
+    "at": 1794150688.794312,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0132.jpg",
+    "at": 1794150688.9338439,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0133.jpg",
+    "at": 1794150689.0400214,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0134.jpg",
+    "at": 1794150689.1424186,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0135.jpg",
+    "at": 1794150689.2588468,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0136.jpg",
+    "at": 1794150689.3785374,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0137.jpg",
+    "at": 1794150689.49546,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0138.jpg",
+    "at": 1794150689.6184597,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0139.jpg",
+    "at": 1794150689.7508335,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0140.jpg",
+    "at": 1794150689.8594024,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0141.jpg",
+    "at": 1794150690.002243,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0142.jpg",
+    "at": 1794150690.1286514,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0143.jpg",
+    "at": 1794150690.253295,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0144.jpg",
+    "at": 1794150690.3721051,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0145.jpg",
+    "at": 1794150690.4952097,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0146.jpg",
+    "at": 1794150690.6270468,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0147.jpg",
+    "at": 1794150690.743701,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0148.jpg",
+    "at": 1794150690.8487256,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0149.jpg",
+    "at": 1794150690.9674623,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0150.jpg",
+    "at": 1794150691.0952454,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0151.jpg",
+    "at": 1794150691.2009575,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0152.jpg",
+    "at": 1794150691.3060572,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0153.jpg",
+    "at": 1794150691.4128416,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 11.0
+  },
+  {
+    "file": "0154.jpg",
+    "at": 1794150691.5167696,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0155.jpg",
+    "at": 1794150691.7355185,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0156.jpg",
+    "at": 1794150691.8849916,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0157.jpg",
+    "at": 1794150691.9884284,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0158.jpg",
+    "at": 1794150692.1442215,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0159.jpg",
+    "at": 1794150692.2508726,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0160.jpg",
+    "at": 1794150692.4593074,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 9.7
+  },
+  {
+    "file": "0161.jpg",
+    "at": 1794150692.6780698,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0162.jpg",
+    "at": 1794150692.7829964,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0163.jpg",
+    "at": 1794150692.9026508,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0164.jpg",
+    "at": 1794150693.0079424,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0165.jpg",
+    "at": 1794150693.1122892,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0166.jpg",
+    "at": 1794150693.2337801,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0167.jpg",
+    "at": 1794150693.3424644,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0168.jpg",
+    "at": 1794150693.4760222,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0169.jpg",
+    "at": 1794150693.6833067,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0170.jpg",
+    "at": 1794150693.8016753,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0171.jpg",
+    "at": 1794150693.9166415,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0172.jpg",
+    "at": 1794150694.0372138,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0173.jpg",
+    "at": 1794150694.1440833,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0174.jpg",
+    "at": 1794150694.260452,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0175.jpg",
+    "at": 1794150694.3787866,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0176.jpg",
+    "at": 1794150694.6168346,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0177.jpg",
+    "at": 1794150694.7582428,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0178.jpg",
+    "at": 1794150694.896083,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0179.jpg",
+    "at": 1794150695.0037239,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0180.jpg",
+    "at": 1794150695.1181617,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0181.jpg",
+    "at": 1794150695.2643864,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0182.jpg",
+    "at": 1794150695.367816,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0183.jpg",
+    "at": 1794150695.4725568,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0184.jpg",
+    "at": 1794150695.5958827,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0185.jpg",
+    "at": 1794150695.7286808,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0186.jpg",
+    "at": 1794150695.8440797,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0187.jpg",
+    "at": 1794150695.9765947,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0188.jpg",
+    "at": 1794150696.093966,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0189.jpg",
+    "at": 1794150696.1973798,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0190.jpg",
+    "at": 1794150696.446038,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0191.jpg",
+    "at": 1794150696.5617578,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0192.jpg",
+    "at": 1794150696.7024682,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0193.jpg",
+    "at": 1794150696.832266,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0194.jpg",
+    "at": 1794150696.959642,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0195.jpg",
+    "at": 1794150697.0848866,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0196.jpg",
+    "at": 1794150697.2115147,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0197.jpg",
+    "at": 1794150697.3172011,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0198.jpg",
+    "at": 1794150697.5374048,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0199.jpg",
+    "at": 1794150697.680039,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0200.jpg",
+    "at": 1794150697.7871923,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 12.2
+  },
+  {
+    "file": "0201.jpg",
+    "at": 1794150697.9228876,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0202.jpg",
+    "at": 1794150698.0630808,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0203.jpg",
+    "at": 1794150698.2088356,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0204.jpg",
+    "at": 1794150698.3518095,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0205.jpg",
+    "at": 1794150698.475797,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0206.jpg",
+    "at": 1794150698.5762367,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0207.jpg",
+    "at": 1794150698.6991167,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0208.jpg",
+    "at": 1794150698.8277721,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0209.jpg",
+    "at": 1794150698.95441,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.3
+  },
+  {
+    "file": "0210.jpg",
+    "at": 1794150699.0839436,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0211.jpg",
+    "at": 1794150699.215329,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0212.jpg",
+    "at": 1794150699.3360224,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0213.jpg",
+    "at": 1794150699.470017,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0214.jpg",
+    "at": 1794150699.6026094,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0215.jpg",
+    "at": 1794150699.740911,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0216.jpg",
+    "at": 1794150699.868532,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0217.jpg",
+    "at": 1794150700.0144892,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0218.jpg",
+    "at": 1794150700.118539,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0219.jpg",
+    "at": 1794150700.2502537,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0220.jpg",
+    "at": 1794150700.3567574,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0221.jpg",
+    "at": 1794150700.4816172,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0222.jpg",
+    "at": 1794150700.6272924,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0223.jpg",
+    "at": 1794150700.769585,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0224.jpg",
+    "at": 1794150700.9175348,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0225.jpg",
+    "at": 1794150701.0428348,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.0
+  },
+  {
+    "file": "0226.jpg",
+    "at": 1794150701.1877255,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0227.jpg",
+    "at": 1794150701.4208887,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0228.jpg",
+    "at": 1794150701.5512218,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  },
+  {
+    "file": "0229.jpg",
+    "at": 1794150701.6929224,
+    "automatic": {
+      "active": false,
+      "status": "Stopped: lane recovery timed out",
+      "lane_valid": false,
+      "steering": 94,
+      "pwm": 76,
+      "reason": "Two supported lane tracks required"
+    },
+    "pwm": 0,
+    "fps": 10.6
+  }
+]

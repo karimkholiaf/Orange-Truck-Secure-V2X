@@ -1,0 +1,98 @@
+{
+ "kind": "pause",
+ "reason": "Lane invalid: Only left boundary visible",
+ "wall": 1794483214.4451845,
+ "run_s": 40.121,
+ "frame_age_s": 0.038,
+ "lease_age_s": 0.093,
+ "lane_valid": false,
+ "lane_reason": "Only left boundary visible",
+ "steering": 94,
+ "support": null,
+ "streak": 0,
+ "pwm": 40,
+ "commands_sent": 301,
+ "seq": 3,
+ "ack": {
+  "direction": "forward",
+  "pwm": 40,
+  "steering": 89,
+  "at": 1794483214.3824656
+ },
+ "arduino_last": "STATE forward 40 89",
+ "events": [
+  {
+   "kind": "start",
+   "reason": "Operator start",
+   "wall": 1794483174.324231,
+   "run_s": 0.0,
+   "frame_age_s": 0.034,
+   "lease_age_s": 0.0,
+   "lane_valid": true,
+   "lane_reason": "Both lane curves supported",
+   "steering": 88,
+   "support": [
+    12,
+    10
+   ],
+   "streak": 77,
+   "pwm": 40,
+   "commands_sent": 0,
+   "seq": 1,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 94,
+    "at": 1794483035.768676
+   },
+   "arduino_last": "STATE stopped 0 94"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from left boundary only",
+   "wall": 1794483213.0391986,
+   "run_s": 38.715,
+   "frame_age_s": 0.033,
+   "lease_age_s": 0.092,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 40,
+   "commands_sent": 290,
+   "seq": 2,
+   "ack": {
+    "direction": "forward",
+    "pwm": 40,
+    "steering": 92,
+    "at": 1794483212.9486952
+   },
+   "arduino_last": "STATE forward 40 92"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Only left boundary visible",
+   "wall": 1794483214.4451845,
+   "run_s": 40.121,
+   "frame_age_s": 0.038,
+   "lease_age_s": 0.093,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 40,
+   "commands_sent": 301,
+   "seq": 3,
+   "ack": {
+    "direction": "forward",
+    "pwm": 40,
+    "steering": 89,
+    "at": 1794483214.3824656
+   },
+   "arduino_last": "STATE forward 40 89"
+  }
+ ],
+ "dropped_frames": 0
+}

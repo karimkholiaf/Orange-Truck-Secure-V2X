@@ -1,0 +1,907 @@
+[
+ {
+  "index": 0,
+  "wall": 1794648736.3909178,
+  "active": true,
+  "valid": true,
+  "steering": 111,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   6,
+   10
+  ],
+  "lane": {
+   "offset": -0.128,
+   "heading_deg": -56.0,
+   "target_u": -0.488,
+   "target_z": 0.7,
+   "steer_deg": -16.9,
+   "z": 0.42,
+   "width": 1.32,
+   "left_u": -0.753,
+   "right_u": 0.609
+  }
+ },
+ {
+  "index": 1,
+  "wall": 1794648736.4586742,
+  "active": true,
+  "valid": true,
+  "steering": 111,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   6,
+   10
+  ],
+  "lane": {
+   "offset": -0.13,
+   "heading_deg": -56.6,
+   "target_u": -0.495,
+   "target_z": 0.7,
+   "steer_deg": -17.05,
+   "z": 0.42,
+   "width": 1.33,
+   "left_u": -0.748,
+   "right_u": 0.609
+  }
+ },
+ {
+  "index": 2,
+  "wall": 1794648736.5907567,
+  "active": true,
+  "valid": true,
+  "steering": 111,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   19,
+   10
+  ],
+  "lane": {
+   "offset": -0.054,
+   "heading_deg": -58.9,
+   "target_u": -0.481,
+   "target_z": 0.7,
+   "steer_deg": -16.73,
+   "z": 0.41,
+   "width": 1.26,
+   "left_u": -0.464,
+   "right_u": 0.623
+  }
+ },
+ {
+  "index": 3,
+  "wall": 1794648736.6587868,
+  "active": true,
+  "valid": true,
+  "steering": 111,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   19,
+   10
+  ],
+  "lane": {
+   "offset": -0.057,
+   "heading_deg": -59.9,
+   "target_u": -0.489,
+   "target_z": 0.7,
+   "steer_deg": -16.93,
+   "z": 0.41,
+   "width": 1.26,
+   "left_u": -0.464,
+   "right_u": 0.628
+  }
+ },
+ {
+  "index": 4,
+  "wall": 1794648736.7907333,
+  "active": true,
+  "valid": true,
+  "steering": 104,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   6,
+   9
+  ],
+  "lane": {
+   "offset": -0.119,
+   "heading_deg": -36.6,
+   "target_u": -0.273,
+   "target_z": 0.7,
+   "steer_deg": -10.5,
+   "z": 0.43,
+   "width": 1.12,
+   "left_u": -0.723,
+   "right_u": 0.558
+  }
+ },
+ {
+  "index": 5,
+  "wall": 1794648736.8543115,
+  "active": true,
+  "valid": true,
+  "steering": 104,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   14,
+   9
+  ],
+  "lane": {
+   "offset": -0.103,
+   "heading_deg": -70.5,
+   "target_u": -0.175,
+   "target_z": 0.46,
+   "steer_deg": -10.32,
+   "z": 0.4,
+   "width": 1.26,
+   "left_u": -0.467,
+   "right_u": 0.538
+  }
+ },
+ {
+  "index": 6,
+  "wall": 1794648736.922251,
+  "active": true,
+  "valid": true,
+  "steering": 104,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   14,
+   9
+  ],
+  "lane": {
+   "offset": -0.105,
+   "heading_deg": -68.9,
+   "target_u": -0.172,
+   "target_z": 0.46,
+   "steer_deg": -10.16,
+   "z": 0.41,
+   "width": 1.26,
+   "left_u": -0.467,
+   "right_u": 0.538
+  }
+ },
+ {
+  "index": 7,
+  "wall": 1794648736.9906054,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   14,
+   9
+  ],
+  "lane": {
+   "offset": -0.068,
+   "heading_deg": -61.7,
+   "target_u": -0.153,
+   "target_z": 0.47,
+   "steer_deg": -8.98,
+   "z": 0.37,
+   "width": 1.32,
+   "left_u": -0.467,
+   "right_u": 0.628
+  }
+ },
+ {
+  "index": 8,
+  "wall": 1794648737.1230266,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.082,
+   "heading_deg": -61.8,
+   "target_u": -0.16,
+   "target_z": 0.47,
+   "steer_deg": -9.32,
+   "z": 0.38,
+   "width": 1.28,
+   "left_u": -0.479,
+   "right_u": 0.6
+  }
+ },
+ {
+  "index": 9,
+  "wall": 1794648737.1908524,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.088,
+   "heading_deg": -61.4,
+   "target_u": -0.159,
+   "target_z": 0.47,
+   "steer_deg": -9.21,
+   "z": 0.39,
+   "width": 1.24,
+   "left_u": -0.479,
+   "right_u": 0.578
+  }
+ },
+ {
+  "index": 10,
+  "wall": 1794648737.3227165,
+  "active": true,
+  "valid": true,
+  "steering": 104,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.093,
+   "heading_deg": -64.9,
+   "target_u": -0.17,
+   "target_z": 0.47,
+   "steer_deg": -9.83,
+   "z": 0.4,
+   "width": 1.24,
+   "left_u": -0.479,
+   "right_u": 0.573
+  }
+ },
+ {
+  "index": 11,
+  "wall": 1794648737.3907068,
+  "active": true,
+  "valid": true,
+  "steering": 104,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.097,
+   "heading_deg": -66.0,
+   "target_u": -0.172,
+   "target_z": 0.47,
+   "steer_deg": -9.95,
+   "z": 0.4,
+   "width": 1.23,
+   "left_u": -0.479,
+   "right_u": 0.569
+  }
+ },
+ {
+  "index": 12,
+  "wall": 1794648737.5229938,
+  "active": true,
+  "valid": true,
+  "steering": 104,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.095,
+   "heading_deg": -66.3,
+   "target_u": -0.173,
+   "target_z": 0.47,
+   "steer_deg": -10.02,
+   "z": 0.4,
+   "width": 1.23,
+   "left_u": -0.479,
+   "right_u": 0.569
+  }
+ },
+ {
+  "index": 13,
+  "wall": 1794648737.5907393,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.105,
+   "heading_deg": -54.0,
+   "target_u": -0.158,
+   "target_z": 0.47,
+   "steer_deg": -9.21,
+   "z": 0.37,
+   "width": 1.3,
+   "left_u": -0.479,
+   "right_u": 0.569
+  }
+ },
+ {
+  "index": 14,
+  "wall": 1794648737.7224693,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   11
+  ],
+  "lane": {
+   "offset": -0.039,
+   "heading_deg": -59.4,
+   "target_u": -0.151,
+   "target_z": 0.47,
+   "steer_deg": -8.85,
+   "z": 0.38,
+   "width": 1.24,
+   "left_u": -0.479,
+   "right_u": 0.591
+  }
+ },
+ {
+  "index": 15,
+  "wall": 1794648737.7907183,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   11
+  ],
+  "lane": {
+   "offset": -0.038,
+   "heading_deg": -60.0,
+   "target_u": -0.154,
+   "target_z": 0.47,
+   "steer_deg": -9.03,
+   "z": 0.38,
+   "width": 1.24,
+   "left_u": -0.479,
+   "right_u": 0.595
+  }
+ },
+ {
+  "index": 16,
+  "wall": 1794648737.9225714,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   11
+  ],
+  "lane": {
+   "offset": -0.039,
+   "heading_deg": -62.2,
+   "target_u": -0.158,
+   "target_z": 0.47,
+   "steer_deg": -9.22,
+   "z": 0.39,
+   "width": 1.22,
+   "left_u": -0.479,
+   "right_u": 0.587
+  }
+ },
+ {
+  "index": 17,
+  "wall": 1794648737.9903905,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.039,
+   "heading_deg": -65.7,
+   "target_u": -0.162,
+   "target_z": 0.47,
+   "steer_deg": -9.49,
+   "z": 0.39,
+   "width": 1.21,
+   "left_u": -0.479,
+   "right_u": 0.583
+  }
+ },
+ {
+  "index": 18,
+  "wall": 1794648738.122861,
+  "active": true,
+  "valid": true,
+  "steering": 102,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   12,
+   12
+  ],
+  "lane": {
+   "offset": -0.034,
+   "heading_deg": -54.2,
+   "target_u": -0.128,
+   "target_z": 0.45,
+   "steer_deg": -7.78,
+   "z": 0.36,
+   "width": 1.23,
+   "left_u": -0.479,
+   "right_u": 0.57
+  }
+ },
+ {
+  "index": 19,
+  "wall": 1794648738.190738,
+  "active": true,
+  "valid": true,
+  "steering": 102,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   12,
+   11
+  ],
+  "lane": {
+   "offset": -0.09,
+   "heading_deg": -52.3,
+   "target_u": -0.127,
+   "target_z": 0.45,
+   "steer_deg": -7.79,
+   "z": 0.36,
+   "width": 1.24,
+   "left_u": -0.479,
+   "right_u": 0.561
+  }
+ },
+ {
+  "index": 20,
+  "wall": 1794648738.322912,
+  "active": true,
+  "valid": true,
+  "steering": 102,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   12,
+   11
+  ],
+  "lane": {
+   "offset": -0.088,
+   "heading_deg": -48.6,
+   "target_u": -0.127,
+   "target_z": 0.45,
+   "steer_deg": -7.73,
+   "z": 0.36,
+   "width": 1.24,
+   "left_u": -0.477,
+   "right_u": 0.553
+  }
+ },
+ {
+  "index": 21,
+  "wall": 1794648738.390919,
+  "active": true,
+  "valid": true,
+  "steering": 102,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.091,
+   "heading_deg": -49.2,
+   "target_u": -0.133,
+   "target_z": 0.46,
+   "steer_deg": -8.02,
+   "z": 0.37,
+   "width": 1.24,
+   "left_u": -0.467,
+   "right_u": 0.544
+  }
+ },
+ {
+  "index": 22,
+  "wall": 1794648738.5227883,
+  "active": true,
+  "valid": true,
+  "steering": 102,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.082,
+   "heading_deg": -61.9,
+   "target_u": -0.136,
+   "target_z": 0.45,
+   "steer_deg": -8.28,
+   "z": 0.38,
+   "width": 1.2,
+   "left_u": -0.467,
+   "right_u": 0.544
+  }
+ },
+ {
+  "index": 23,
+  "wall": 1794648738.591005,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.083,
+   "heading_deg": -61.8,
+   "target_u": -0.141,
+   "target_z": 0.45,
+   "steer_deg": -8.52,
+   "z": 0.38,
+   "width": 1.2,
+   "left_u": -0.467,
+   "right_u": 0.54
+  }
+ },
+ {
+  "index": 24,
+  "wall": 1794648738.7234502,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.084,
+   "heading_deg": -68.7,
+   "target_u": -0.141,
+   "target_z": 0.45,
+   "steer_deg": -8.67,
+   "z": 0.4,
+   "width": 1.17,
+   "left_u": -0.467,
+   "right_u": 0.536
+  }
+ },
+ {
+  "index": 25,
+  "wall": 1794648738.7907176,
+  "active": true,
+  "valid": true,
+  "steering": 100,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.082,
+   "heading_deg": -72.8,
+   "target_u": -0.092,
+   "target_z": 0.44,
+   "steer_deg": -5.77,
+   "z": 0.4,
+   "width": 1.17,
+   "left_u": -0.467,
+   "right_u": 0.532
+  }
+ },
+ {
+  "index": 26,
+  "wall": 1794648738.9227722,
+  "active": true,
+  "valid": true,
+  "steering": 106,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   12
+  ],
+  "lane": {
+   "offset": -0.049,
+   "heading_deg": -76.1,
+   "target_u": -0.198,
+   "target_z": 0.44,
+   "steer_deg": -12.02,
+   "z": 0.4,
+   "width": 1.2,
+   "left_u": -0.467,
+   "right_u": 0.532
+  }
+ },
+ {
+  "index": 27,
+  "wall": 1794648738.9864566,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   13
+  ],
+  "lane": {
+   "offset": -0.038,
+   "heading_deg": -70.4,
+   "target_u": -0.141,
+   "target_z": 0.44,
+   "steer_deg": -8.73,
+   "z": 0.38,
+   "width": 1.18,
+   "left_u": -0.467,
+   "right_u": 0.559
+  }
+ },
+ {
+  "index": 28,
+  "wall": 1794648739.0549536,
+  "active": true,
+  "valid": true,
+  "steering": 103,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   12,
+   14
+  ],
+  "lane": {
+   "offset": -0.039,
+   "heading_deg": -72.2,
+   "target_u": -0.148,
+   "target_z": 0.44,
+   "steer_deg": -9.13,
+   "z": 0.39,
+   "width": 1.19,
+   "left_u": -0.479,
+   "right_u": 0.555
+  }
+ },
+ {
+  "index": 29,
+  "wall": 1794648739.1224558,
+  "active": true,
+  "valid": true,
+  "steering": 105,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   12,
+   13
+  ],
+  "lane": {
+   "offset": -0.039,
+   "heading_deg": -73.5,
+   "target_u": -0.172,
+   "target_z": 0.44,
+   "steer_deg": -10.59,
+   "z": 0.39,
+   "width": 1.2,
+   "left_u": -0.479,
+   "right_u": 0.555
+  }
+ },
+ {
+  "index": 30,
+  "wall": 1794648739.254876,
+  "active": true,
+  "valid": true,
+  "steering": 97,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   10,
+   14
+  ],
+  "lane": {
+   "offset": -0.06,
+   "heading_deg": -72.2,
+   "target_u": -0.05,
+   "target_z": 0.42,
+   "steer_deg": -3.32,
+   "z": 0.38,
+   "width": 1.16,
+   "left_u": -0.479,
+   "right_u": 0.551
+  }
+ },
+ {
+  "index": 31,
+  "wall": 1794648739.322909,
+  "active": true,
+  "valid": true,
+  "steering": 97,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   10,
+   14
+  ],
+  "lane": {
+   "offset": -0.042,
+   "heading_deg": -73.2,
+   "target_u": -0.052,
+   "target_z": 0.42,
+   "steer_deg": -3.45,
+   "z": 0.38,
+   "width": 1.17,
+   "left_u": -0.479,
+   "right_u": 0.551
+  }
+ },
+ {
+  "index": 32,
+  "wall": 1794648739.4551136,
+  "active": true,
+  "valid": true,
+  "steering": 105,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   10,
+   14
+  ],
+  "lane": {
+   "offset": -0.045,
+   "heading_deg": -77.6,
+   "target_u": -0.163,
+   "target_z": 0.41,
+   "steer_deg": -10.53,
+   "z": 0.39,
+   "width": 1.19,
+   "left_u": -0.479,
+   "right_u": 0.547
+  }
+ },
+ {
+  "index": 33,
+  "wall": 1794648739.5229034,
+  "active": true,
+  "valid": true,
+  "steering": 105,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   10,
+   11
+  ],
+  "lane": {
+   "offset": -0.028,
+   "heading_deg": -78.2,
+   "target_u": -0.163,
+   "target_z": 0.41,
+   "steer_deg": -10.53,
+   "z": 0.38,
+   "width": 1.19,
+   "left_u": -0.479,
+   "right_u": 0.551
+  }
+ },
+ {
+  "index": 34,
+  "wall": 1794648739.6553195,
+  "active": true,
+  "valid": true,
+  "steering": 109,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   10
+  ],
+  "lane": {
+   "offset": -0.104,
+   "heading_deg": -57.7,
+   "target_u": -0.428,
+   "target_z": 0.7,
+   "steer_deg": -15.33,
+   "z": 0.4,
+   "width": 1.32,
+   "left_u": -0.479,
+   "right_u": 0.544
+  }
+ },
+ {
+  "index": 35,
+  "wall": 1794648739.7229931,
+  "active": true,
+  "valid": true,
+  "steering": 109,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   14,
+   10
+  ],
+  "lane": {
+   "offset": -0.106,
+   "heading_deg": -57.4,
+   "target_u": -0.425,
+   "target_z": 0.7,
+   "steer_deg": -15.24,
+   "z": 0.4,
+   "width": 1.32,
+   "left_u": -0.477,
+   "right_u": 0.544
+  }
+ },
+ {
+  "index": 36,
+  "wall": 1794648739.8556874,
+  "active": true,
+  "valid": true,
+  "steering": 109,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   9
+  ],
+  "lane": {
+   "offset": -0.108,
+   "heading_deg": -56.2,
+   "target_u": -0.414,
+   "target_z": 0.7,
+   "steer_deg": -14.94,
+   "z": 0.39,
+   "width": 1.33,
+   "left_u": -0.477,
+   "right_u": 0.544
+  }
+ },
+ {
+  "index": 37,
+  "wall": 1794648739.9228227,
+  "active": true,
+  "valid": true,
+  "steering": 109,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   13,
+   9
+  ],
+  "lane": {
+   "offset": -0.11,
+   "heading_deg": -55.3,
+   "target_u": -0.42,
+   "target_z": 0.7,
+   "steer_deg": -15.1,
+   "z": 0.39,
+   "width": 1.33,
+   "left_u": -0.477,
+   "right_u": 0.549
+  }
+ },
+ {
+  "index": 38,
+  "wall": 1794648740.0548055,
+  "active": true,
+  "valid": true,
+  "steering": 109,
+  "reason": "Both lane boundaries supported",
+  "support_bands": [
+   14,
+   13
+  ],
+  "lane": {
+   "offset": -0.113,
+   "heading_deg": -54.1,
+   "target_u": -0.409,
+   "target_z": 0.7,
+   "steer_deg": -14.81,
+   "z": 0.38,
+   "width": 1.3,
+   "left_u": -0.468,
+   "right_u": 0.549
+  }
+ },
+ {
+  "index": 39,
+  "wall": 1794648740.121758,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Two supported lane tracks required"
+ }
+]

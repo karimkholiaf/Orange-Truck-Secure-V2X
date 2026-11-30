@@ -1,0 +1,182 @@
+[
+  {
+    "name": "0_encrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "encrypt",
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "iv": "000102030405060708090a0b",
+      "aad": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "data": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "tag": ""
+    },
+    "expected": "b34d85ed423ed17363fb4ba11a8e5e27831728d567d8cbc1de18cb1628799c53",
+    "expected_tag": "c2c97f29c450995ab73048434a45c177",
+    "auth_ok": true
+  },
+  {
+    "name": "0_decrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "iv": "000102030405060708090a0b",
+      "aad": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "data": "b34d85ed423ed17363fb4ba11a8e5e27831728d567d8cbc1de18cb1628799c53",
+      "tag": "c2c97f29c450995ab73048434a45c177"
+    },
+    "expected": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "expected_tag": "c2c97f29c450995ab73048434a45c177",
+    "auth_ok": true
+  },
+  {
+    "name": "0_decrypt_bad_tag",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "iv": "000102030405060708090a0b",
+      "aad": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "data": "b34d85ed423ed17363fb4ba11a8e5e27831728d567d8cbc1de18cb1628799c53",
+      "tag": "c3c97f29c450995ab73048434a45c177"
+    },
+    "expected": "",
+    "expected_tag": "c2c97f29c450995ab73048434a45c177",
+    "auth_ok": false
+  },
+  {
+    "name": "1_encrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "encrypt",
+      "key": "1112131415161718191a1b1c1d1e1f20",
+      "iv": "0d0e0f101112131415161718",
+      "aad": "0708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20212223242526",
+      "data": "2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a",
+      "tag": ""
+    },
+    "expected": "3bf37b6a79fa083dda9ebe7a3dd605fccf69b74896877258f49c14143e055518",
+    "expected_tag": "7bb9f96769c1eb4b93da0e1de508e274",
+    "auth_ok": true
+  },
+  {
+    "name": "1_decrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "1112131415161718191a1b1c1d1e1f20",
+      "iv": "0d0e0f101112131415161718",
+      "aad": "0708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20212223242526",
+      "data": "3bf37b6a79fa083dda9ebe7a3dd605fccf69b74896877258f49c14143e055518",
+      "tag": "7bb9f96769c1eb4b93da0e1de508e274"
+    },
+    "expected": "2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a",
+    "expected_tag": "7bb9f96769c1eb4b93da0e1de508e274",
+    "auth_ok": true
+  },
+  {
+    "name": "1_decrypt_bad_tag",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "1112131415161718191a1b1c1d1e1f20",
+      "iv": "0d0e0f101112131415161718",
+      "aad": "0708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20212223242526",
+      "data": "3bf37b6a79fa083dda9ebe7a3dd605fccf69b74896877258f49c14143e055518",
+      "tag": "7ab9f96769c1eb4b93da0e1de508e274"
+    },
+    "expected": "",
+    "expected_tag": "7bb9f96769c1eb4b93da0e1de508e274",
+    "auth_ok": false
+  },
+  {
+    "name": "2_encrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "encrypt",
+      "key": "22232425262728292a2b2c2d2e2f3031",
+      "iv": "1a1b1c1d1e1f202122232425",
+      "aad": "0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d",
+      "data": "363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455",
+      "tag": ""
+    },
+    "expected": "b2c02d6eeab9fd7e330936484cd034c79e64056943b2175f46c946f0ed034133",
+    "expected_tag": "db4be3144d3a9a60a64d85bfd2784c77",
+    "auth_ok": true
+  },
+  {
+    "name": "2_decrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "22232425262728292a2b2c2d2e2f3031",
+      "iv": "1a1b1c1d1e1f202122232425",
+      "aad": "0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d",
+      "data": "b2c02d6eeab9fd7e330936484cd034c79e64056943b2175f46c946f0ed034133",
+      "tag": "db4be3144d3a9a60a64d85bfd2784c77"
+    },
+    "expected": "363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455",
+    "expected_tag": "db4be3144d3a9a60a64d85bfd2784c77",
+    "auth_ok": true
+  },
+  {
+    "name": "2_decrypt_bad_tag",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "22232425262728292a2b2c2d2e2f3031",
+      "iv": "1a1b1c1d1e1f202122232425",
+      "aad": "0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d",
+      "data": "b2c02d6eeab9fd7e330936484cd034c79e64056943b2175f46c946f0ed034133",
+      "tag": "da4be3144d3a9a60a64d85bfd2784c77"
+    },
+    "expected": "",
+    "expected_tag": "db4be3144d3a9a60a64d85bfd2784c77",
+    "auth_ok": false
+  },
+  {
+    "name": "3_encrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "encrypt",
+      "key": "333435363738393a3b3c3d3e3f404142",
+      "iv": "2728292a2b2c2d2e2f303132",
+      "aad": "15161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f3031323334",
+      "data": "4142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f60",
+      "tag": ""
+    },
+    "expected": "81d9d87f97ff470c2f183fefb9c1ff3d7b1492515f85cb6006143f867a74b335",
+    "expected_tag": "0c7539e264dd3d1ab99f90c138175ae2",
+    "auth_ok": true
+  },
+  {
+    "name": "3_decrypt_valid",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "333435363738393a3b3c3d3e3f404142",
+      "iv": "2728292a2b2c2d2e2f303132",
+      "aad": "15161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f3031323334",
+      "data": "81d9d87f97ff470c2f183fefb9c1ff3d7b1492515f85cb6006143f867a74b335",
+      "tag": "0c7539e264dd3d1ab99f90c138175ae2"
+    },
+    "expected": "4142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f60",
+    "expected_tag": "0c7539e264dd3d1ab99f90c138175ae2",
+    "auth_ok": true
+  },
+  {
+    "name": "3_decrypt_bad_tag",
+    "request": {
+      "version": 1,
+      "op": "decrypt",
+      "key": "333435363738393a3b3c3d3e3f404142",
+      "iv": "2728292a2b2c2d2e2f303132",
+      "aad": "15161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f3031323334",
+      "data": "81d9d87f97ff470c2f183fefb9c1ff3d7b1492515f85cb6006143f867a74b335",
+      "tag": "0d7539e264dd3d1ab99f90c138175ae2"
+    },
+    "expected": "",
+    "expected_tag": "0c7539e264dd3d1ab99f90c138175ae2",
+    "auth_ok": false
+  }
+]

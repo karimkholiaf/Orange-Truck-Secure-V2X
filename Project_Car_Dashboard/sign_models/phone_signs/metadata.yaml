@@ -1,0 +1,42 @@
+description: Ultralytics YOLO11n model trained on C:\Users\Keam5\Desktop\college apps\Grad Project\Grad2\Project_Car_Dashboard\sign_training\dataset\data.yaml
+author: Ultralytics
+date: "2026-11-23T23:31:38.968896+02:00"
+version: "8.4.216"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 320
+- 320
+names:
+  0: stop_sign
+  1: red_light
+  2: yellow_light
+  3: green_light
+  4: bump_sign
+  5: parking_area
+  6: speed limit 10
+  7: speed limit 20
+  8: speed limit 30
+  9: speed limit 40
+  10: speed limit 50
+  11: speed limit 60
+  12: speed limit 70
+  13: speed limit 80
+  14: speed limit 90
+  15: speed limit 100
+  16: speed limit 110
+  17: speed limit 120
+  18: speed limit 130
+args:
+  data: null
+  batch: 1
+  fraction: 1.0
+  quantize: null
+  nms: null
+  dynamic: false
+channels: 3
+end2end: false

@@ -1,0 +1,1459 @@
+{
+  "run_date": "2026-11-18",
+  "groups": [
+    {
+      "test": "Frequency",
+      "components": 1,
+      "minimum_uniformity_p": 0.115387,
+      "passing_min": 100,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "BlockFrequency",
+      "components": 1,
+      "minimum_uniformity_p": 0.249284,
+      "passing_min": 100,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "CumulativeSums",
+      "components": 2,
+      "minimum_uniformity_p": 0.066882,
+      "passing_min": 100,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "Runs",
+      "components": 1,
+      "minimum_uniformity_p": 0.058984,
+      "passing_min": 99,
+      "passing_max": 99,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "LongestRun",
+      "components": 1,
+      "minimum_uniformity_p": 0.739918,
+      "passing_min": 97,
+      "passing_max": 97,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "Rank",
+      "components": 1,
+      "minimum_uniformity_p": 0.171867,
+      "passing_min": 100,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "FFT",
+      "components": 1,
+      "minimum_uniformity_p": 0.224821,
+      "passing_min": 100,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "components": 148,
+      "minimum_uniformity_p": 0.007694,
+      "passing_min": 96,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "OverlappingTemplate",
+      "components": 1,
+      "minimum_uniformity_p": 0.759756,
+      "passing_min": 98,
+      "passing_max": 98,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "Universal",
+      "components": 1,
+      "minimum_uniformity_p": 0.334538,
+      "passing_min": 99,
+      "passing_max": 99,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "ApproximateEntropy",
+      "components": 1,
+      "minimum_uniformity_p": 0.085587,
+      "passing_min": 100,
+      "passing_max": 100,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "RandomExcursions",
+      "components": 8,
+      "minimum_uniformity_p": 0.016911,
+      "passing_min": 62,
+      "passing_max": 65,
+      "sequences": 65,
+      "failed_components": 0
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "components": 18,
+      "minimum_uniformity_p": 0.013411,
+      "passing_min": 63,
+      "passing_max": 65,
+      "sequences": 65,
+      "failed_components": 0
+    },
+    {
+      "test": "Serial",
+      "components": 2,
+      "minimum_uniformity_p": 0.202268,
+      "passing_min": 97,
+      "passing_max": 99,
+      "sequences": 100,
+      "failed_components": 0
+    },
+    {
+      "test": "LinearComplexity",
+      "components": 1,
+      "minimum_uniformity_p": 0.401199,
+      "passing_min": 98,
+      "passing_max": 98,
+      "sequences": 100,
+      "failed_components": 0
+    }
+  ],
+  "components": [
+    {
+      "test": "Frequency",
+      "uniformity_p": 0.115387,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "BlockFrequency",
+      "uniformity_p": 0.249284,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "CumulativeSums",
+      "uniformity_p": 0.066882,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "CumulativeSums",
+      "uniformity_p": 0.383827,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "Runs",
+      "uniformity_p": 0.058984,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "LongestRun",
+      "uniformity_p": 0.739918,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "Rank",
+      "uniformity_p": 0.171867,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "FFT",
+      "uniformity_p": 0.224821,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.171867,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.304126,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.883171,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.12962,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.739918,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.574903,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.834308,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.946308,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.334538,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.924076,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.262249,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.834308,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.153763,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.867692,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.719747,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.455937,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.017912,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.924076,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.759756,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.534146,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.23681,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.23681,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.883171,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.171867,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.048716,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.401199,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.096578,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.366918,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.955835,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.262249,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.897763,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.334538,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.085587,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.946308,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.181557,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.779188,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.289667,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.494392,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.494392,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.224821,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.983453,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.983453,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.319084,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.191687,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.574903,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.657933,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.171867,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.090936,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.115387,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.534146,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.883171,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.657933,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.366918,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.191687,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.319084,
+      "passing": 96,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.108791,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.534146,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.867692,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.437274,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.911413,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.108791,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.202268,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.007694,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.419021,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.595549,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.108791,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.494392,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.304126,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.455937,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.739918,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.090936,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.304126,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.319084,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.678686,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.171867,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.383827,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.289667,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.224821,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.304126,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.616305,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.137282,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.115387,
+      "passing": 96,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.883171,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.026948,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.062821,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.867692,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.015598,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.066882,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.924076,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.911413,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.275709,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.834308,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.202268,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.066882,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.534146,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.383827,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.574903,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.275709,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.719747,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.657933,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.55442,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.935716,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.366918,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.574903,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.514124,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.319084,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.137282,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.739918,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.678686,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.319084,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.987896,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.12962,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.911413,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.334538,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.145326,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.779188,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.657933,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.946308,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.637119,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.455937,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.779188,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.181557,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.048716,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.350485,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.883171,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.514124,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.419021,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.494392,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.983453,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.108791,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.739918,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.935716,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.924076,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.534146,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.474986,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.071177,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.924076,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.383827,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.657933,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.964295,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.719747,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.319084,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.090936,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.383827,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.401199,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.955835,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.883171,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "uniformity_p": 0.678686,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "OverlappingTemplate",
+      "uniformity_p": 0.759756,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "Universal",
+      "uniformity_p": 0.334538,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "ApproximateEntropy",
+      "uniformity_p": 0.085587,
+      "passing": 100,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.155209,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.392456,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.016911,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.057146,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.875539,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.517442,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.422034,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursions",
+      "uniformity_p": 0.242986,
+      "passing": 62,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.287306,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.551026,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.095617,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.484646,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.364146,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.086458,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.013411,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.452799,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.756476,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.204076,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.029796,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.204076,
+      "passing": 65,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.957319,
+      "passing": 63,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.619772,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.619772,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.086458,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.654467,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "uniformity_p": 0.723129,
+      "passing": 64,
+      "sequences": 65,
+      "failed": false
+    },
+    {
+      "test": "Serial",
+      "uniformity_p": 0.202268,
+      "passing": 97,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "Serial",
+      "uniformity_p": 0.494392,
+      "passing": 99,
+      "sequences": 100,
+      "failed": false
+    },
+    {
+      "test": "LinearComplexity",
+      "uniformity_p": 0.401199,
+      "passing": 98,
+      "sequences": 100,
+      "failed": false
+    }
+  ],
+  "sha256": "a33d5f37f7edc225383be7351df75ff2e693224b40582e4b8aae2d355cea992e"
+}

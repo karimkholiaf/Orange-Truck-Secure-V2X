@@ -1,0 +1,392 @@
+[
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.6,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.4,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 11.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 9.7,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 9.7,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 11.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 9.7,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 11.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.3,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.6,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 9.7,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  },
+  {
+    "phase": "connected",
+    "fps": 10.0,
+    "automatic": {
+      "active": false,
+      "status": "Ready to select Automatic",
+      "lane_valid": true,
+      "steering": 91,
+      "pwm": 50,
+      "reason": "Both lane curves supported"
+    },
+    "pwm": 0
+  }
+]

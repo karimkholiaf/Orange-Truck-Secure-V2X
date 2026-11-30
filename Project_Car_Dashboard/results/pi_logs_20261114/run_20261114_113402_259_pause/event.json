@@ -1,0 +1,853 @@
+{
+ "kind": "pause",
+ "reason": "Lane invalid: Two supported lane tracks required",
+ "wall": 1794648842.259728,
+ "run_s": 6.453,
+ "frame_age_s": 0.012,
+ "lease_age_s": 0.03,
+ "lane_valid": false,
+ "lane_reason": "Two supported lane tracks required",
+ "steering": 94,
+ "support": null,
+ "streak": 0,
+ "pwm": 50,
+ "commands_sent": 49,
+ "seq": 34,
+ "ack": {
+  "direction": "forward",
+  "pwm": 50,
+  "steering": 113,
+  "at": 1794648842.1828947
+ },
+ "arduino_last": "STATE forward 50 113",
+ "events": [
+  {
+   "kind": "start",
+   "reason": "Operator start",
+   "wall": 1794648587.5911481,
+   "run_s": 0.0,
+   "frame_age_s": 0.058,
+   "lease_age_s": 0.0,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 92,
+   "support": [
+    26,
+    12
+   ],
+   "streak": 682,
+   "pwm": 50,
+   "commands_sent": 0,
+   "seq": 1,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 94,
+    "at": 1794648579.2939768
+   },
+   "arduino_last": "STATE stopped 0 94"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648610.4755592,
+   "run_s": 22.885,
+   "frame_age_s": 0.021,
+   "lease_age_s": 0.062,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 174,
+   "seq": 2,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 115,
+    "at": 1794648610.475802
+   },
+   "arduino_last": "STATE forward 50 115"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648610.7417223,
+   "run_s": 23.151,
+   "frame_age_s": 0.024,
+   "lease_age_s": 0.12,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 109,
+   "support": [
+    9,
+    20
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 174,
+   "seq": 3,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 115,
+    "at": 1794648610.5371795
+   },
+   "arduino_last": "STATE stopped 0 115"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648610.8045874,
+   "run_s": 23.214,
+   "frame_age_s": 0.018,
+   "lease_age_s": 0.183,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 175,
+   "seq": 4,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 115,
+    "at": 1794648610.8048239
+   },
+   "arduino_last": "STATE forward 50 115"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648612.2711456,
+   "run_s": 24.681,
+   "frame_age_s": 0.017,
+   "lease_age_s": 0.06,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 109,
+   "support": [
+    9,
+    19
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 175,
+   "seq": 5,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 115,
+    "at": 1794648610.814367
+   },
+   "arduino_last": "STATE stopped 0 115"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648612.470701,
+   "run_s": 24.88,
+   "frame_age_s": 0.016,
+   "lease_age_s": 0.061,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 177,
+   "seq": 6,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 115,
+    "at": 1794648612.440296
+   },
+   "arduino_last": "STATE forward 50 115"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648612.993254,
+   "run_s": 25.403,
+   "frame_age_s": 0.008,
+   "lease_age_s": 0.181,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 108,
+   "support": [
+    9,
+    19
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 177,
+   "seq": 7,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 115,
+    "at": 1794648612.501772
+   },
+   "arduino_last": "STATE stopped 0 115"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648613.334754,
+   "run_s": 25.744,
+   "frame_age_s": 0.017,
+   "lease_age_s": 0.123,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 180,
+   "seq": 8,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 114,
+    "at": 1794648613.3350408
+   },
+   "arduino_last": "STATE forward 50 114"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648613.5971055,
+   "run_s": 26.007,
+   "frame_age_s": 0.011,
+   "lease_age_s": 0.181,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 108,
+   "support": [
+    12,
+    20
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 180,
+   "seq": 9,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 114,
+    "at": 1794648613.3661177
+   },
+   "arduino_last": "STATE stopped 0 114"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from left boundary only",
+   "wall": 1794648639.2083719,
+   "run_s": 51.618,
+   "frame_age_s": 0.037,
+   "lease_age_s": 0.196,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 375,
+   "seq": 10,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 82,
+    "at": 1794648639.208727
+   },
+   "arduino_last": "STATE forward 50 82"
+  },
+  {
+   "kind": "resume",
+   "reason": "Both boundaries visible again",
+   "wall": 1794648639.3875196,
+   "run_s": 51.797,
+   "frame_age_s": 0.016,
+   "lease_age_s": 0.153,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 83,
+   "support": [
+    23,
+    14
+   ],
+   "streak": 1,
+   "pwm": 50,
+   "commands_sent": 376,
+   "seq": 11,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 74,
+    "at": 1794648639.3574207
+   },
+   "arduino_last": "STATE forward 50 74"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from left boundary only",
+   "wall": 1794648660.5054085,
+   "run_s": 72.915,
+   "frame_age_s": 0.013,
+   "lease_age_s": 0.092,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 537,
+   "seq": 12,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 110,
+    "at": 1794648660.505655
+   },
+   "arduino_last": "STATE forward 50 110"
+  },
+  {
+   "kind": "resume",
+   "reason": "Both boundaries visible again",
+   "wall": 1794648660.5979397,
+   "run_s": 73.008,
+   "frame_age_s": 0.037,
+   "lease_age_s": 0.184,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 108,
+   "support": [
+    23,
+    12
+   ],
+   "streak": 1,
+   "pwm": 50,
+   "commands_sent": 538,
+   "seq": 13,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 105,
+    "at": 1794648660.5983045
+   },
+   "arduino_last": "STATE forward 50 105"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648668.6270823,
+   "run_s": 81.036,
+   "frame_age_s": 0.005,
+   "lease_age_s": 0.0,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 599,
+   "seq": 14,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 109,
+    "at": 1794648668.627402
+   },
+   "arduino_last": "STATE forward 50 109"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648668.90608,
+   "run_s": 81.316,
+   "frame_age_s": 0.017,
+   "lease_age_s": 0.09,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 104,
+   "support": [
+    8,
+    6
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 599,
+   "seq": 15,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 109,
+    "at": 1794648668.6895332
+   },
+   "arduino_last": "STATE stopped 0 109"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648669.2981296,
+   "run_s": 81.707,
+   "frame_age_s": 0.008,
+   "lease_age_s": 0.091,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 602,
+   "seq": 16,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 110,
+    "at": 1794648669.20708
+   },
+   "arduino_last": "STATE forward 50 110"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648671.1638618,
+   "run_s": 83.574,
+   "frame_age_s": 0.011,
+   "lease_age_s": 0.151,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 104,
+   "support": [
+    8,
+    5
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 602,
+   "seq": 17,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 110,
+    "at": 1794648669.329613
+   },
+   "arduino_last": "STATE stopped 0 110"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648671.3652391,
+   "run_s": 83.775,
+   "frame_age_s": 0.012,
+   "lease_age_s": 0.153,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 604,
+   "seq": 18,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 110,
+    "at": 1794648671.3656056
+   },
+   "arduino_last": "STATE forward 50 110"
+  },
+  {
+   "kind": "resume",
+   "reason": "Lane reacquired",
+   "wall": 1794648671.6426756,
+   "run_s": 84.052,
+   "frame_age_s": 0.021,
+   "lease_age_s": 0.03,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 104,
+   "support": [
+    7,
+    5
+   ],
+   "streak": 3,
+   "pwm": 50,
+   "commands_sent": 604,
+   "seq": 19,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 110,
+    "at": 1794648671.398156
+   },
+   "arduino_last": "STATE stopped 0 110"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from left boundary only",
+   "wall": 1794648672.2436926,
+   "run_s": 84.653,
+   "frame_age_s": 0.022,
+   "lease_age_s": 0.03,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 609,
+   "seq": 20,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 108,
+    "at": 1794648672.213563
+   },
+   "arduino_last": "STATE forward 50 108"
+  },
+  {
+   "kind": "resume",
+   "reason": "Both boundaries visible again",
+   "wall": 1794648672.9727178,
+   "run_s": 85.382,
+   "frame_age_s": 0.019,
+   "lease_age_s": 0.153,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 92,
+   "support": [
+    8,
+    7
+   ],
+   "streak": 1,
+   "pwm": 50,
+   "commands_sent": 614,
+   "seq": 21,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 116,
+    "at": 1794648672.9124434
+   },
+   "arduino_last": "STATE forward 50 116"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from left boundary only",
+   "wall": 1794648673.175152,
+   "run_s": 85.585,
+   "frame_age_s": 0.022,
+   "lease_age_s": 0.153,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 616,
+   "seq": 22,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 100,
+    "at": 1794648673.1754076
+   },
+   "arduino_last": "STATE forward 50 100"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Only left boundary visible",
+   "wall": 1794648673.5043623,
+   "run_s": 85.914,
+   "frame_age_s": 0.019,
+   "lease_age_s": 0.091,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 618,
+   "seq": 23,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 116,
+    "at": 1794648673.4136007
+   },
+   "arduino_last": "STATE forward 50 116"
+  },
+  {
+   "kind": "stop",
+   "reason": "Stopped: lane recovery timed out",
+   "wall": 1794648675.5324492,
+   "run_s": 87.942,
+   "frame_age_s": 0.047,
+   "lease_age_s": 0.12,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 618,
+   "seq": 24,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 116,
+    "at": 1794648673.5365338
+   },
+   "arduino_last": "STATE stopped 0 116"
+  },
+  {
+   "kind": "start",
+   "reason": "Operator start",
+   "wall": 1794648713.5416899,
+   "run_s": 0.0,
+   "frame_age_s": 0.009,
+   "lease_age_s": 0.0,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 110,
+   "support": [
+    26,
+    5
+   ],
+   "streak": 55,
+   "pwm": 50,
+   "commands_sent": 0,
+   "seq": 25,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 116,
+    "at": 1794648675.5643394
+   },
+   "arduino_last": "STATE stopped 0 116"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from left boundary only",
+   "wall": 1794648719.1453822,
+   "run_s": 5.604,
+   "frame_age_s": 0.017,
+   "lease_age_s": 0.185,
+   "lane_valid": false,
+   "lane_reason": "Only left boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 43,
+   "seq": 26,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 105,
+    "at": 1794648719.1457617
+   },
+   "arduino_last": "STATE forward 50 105"
+  },
+  {
+   "kind": "resume",
+   "reason": "Both boundaries visible again",
+   "wall": 1794648720.9433255,
+   "run_s": 7.402,
+   "frame_age_s": 0.015,
+   "lease_age_s": 0.183,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 103,
+   "support": [
+    25,
+    6
+   ],
+   "streak": 1,
+   "pwm": 50,
+   "commands_sent": 56,
+   "seq": 27,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 96,
+    "at": 1794648720.9132197
+   },
+   "arduino_last": "STATE forward 50 96"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648740.124189,
+   "run_s": 26.583,
+   "frame_age_s": 0.007,
+   "lease_age_s": 0.153,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 201,
+   "seq": 28,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 115,
+    "at": 1794648740.1245022
+   },
+   "arduino_last": "STATE forward 50 115"
+  },
+  {
+   "kind": "stop",
+   "reason": "Stopped: lane recovery timed out",
+   "wall": 1794648742.125519,
+   "run_s": 28.585,
+   "frame_age_s": 0.076,
+   "lease_age_s": 0.151,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 201,
+   "seq": 29,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 115,
+    "at": 1794648740.1560988
+   },
+   "arduino_last": "STATE stopped 0 115"
+  },
+  {
+   "kind": "start",
+   "reason": "Operator start",
+   "wall": 1794648835.8063762,
+   "run_s": 0.0,
+   "frame_age_s": 0.024,
+   "lease_age_s": 0.0,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 104,
+   "support": [
+    6,
+    14
+   ],
+   "streak": 83,
+   "pwm": 50,
+   "commands_sent": 0,
+   "seq": 30,
+   "ack": {
+    "direction": "stopped",
+    "pwm": 0,
+    "steering": 115,
+    "at": 1794648818.4148307
+   },
+   "arduino_last": "STATE stopped 0 115"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from right boundary only",
+   "wall": 1794648836.6782587,
+   "run_s": 0.872,
+   "frame_age_s": 0.028,
+   "lease_age_s": 0.03,
+   "lane_valid": false,
+   "lane_reason": "Only right boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 7,
+   "seq": 31,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 103,
+    "at": 1794648836.6476178
+   },
+   "arduino_last": "STATE forward 50 103"
+  },
+  {
+   "kind": "resume",
+   "reason": "Both boundaries visible again",
+   "wall": 1794648840.529188,
+   "run_s": 4.723,
+   "frame_age_s": 0.015,
+   "lease_age_s": 0.091,
+   "lane_valid": true,
+   "lane_reason": "Both lane boundaries supported",
+   "steering": 88,
+   "support": [
+    5,
+    8
+   ],
+   "streak": 1,
+   "pwm": 50,
+   "commands_sent": 36,
+   "seq": 32,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 115,
+    "at": 1794648840.4388776
+   },
+   "arduino_last": "STATE forward 50 115"
+  },
+  {
+   "kind": "single",
+   "reason": "Steering from right boundary only",
+   "wall": 1794648840.7243702,
+   "run_s": 4.918,
+   "frame_age_s": 0.01,
+   "lease_age_s": 0.092,
+   "lane_valid": false,
+   "lane_reason": "Only right boundary visible",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 38,
+   "seq": 33,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 99,
+    "at": 1794648840.724673
+   },
+   "arduino_last": "STATE forward 50 99"
+  },
+  {
+   "kind": "pause",
+   "reason": "Lane invalid: Two supported lane tracks required",
+   "wall": 1794648842.259728,
+   "run_s": 6.453,
+   "frame_age_s": 0.012,
+   "lease_age_s": 0.03,
+   "lane_valid": false,
+   "lane_reason": "Two supported lane tracks required",
+   "steering": 94,
+   "support": null,
+   "streak": 0,
+   "pwm": 50,
+   "commands_sent": 49,
+   "seq": 34,
+   "ack": {
+    "direction": "forward",
+    "pwm": 50,
+    "steering": 113,
+    "at": 1794648842.1828947
+   },
+   "arduino_last": "STATE forward 50 113"
+  }
+ ],
+ "dropped_frames": 0
+}

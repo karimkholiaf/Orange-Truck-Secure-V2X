@@ -1,0 +1,802 @@
+[
+ {
+  "index": 0,
+  "wall": 1794649066.8598034,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.062,
+   "heading_deg": 37.2,
+   "target_u": 0.565,
+   "target_z": 0.7,
+   "steer_deg": 18.64,
+   "z": -0.05,
+   "side": "left",
+   "u": -0.446,
+   "steering": 75,
+   "support": 24
+  }
+ },
+ {
+  "index": 1,
+  "wall": 1794649066.9273705,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.035,
+   "heading_deg": 34.4,
+   "target_u": 0.592,
+   "target_z": 0.7,
+   "steer_deg": 19.2,
+   "z": -0.03,
+   "side": "left",
+   "u": -0.438,
+   "steering": 75,
+   "support": 24
+  }
+ },
+ {
+  "index": 2,
+  "wall": 1794649067.0598016,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.019,
+   "heading_deg": 32.2,
+   "target_u": 0.576,
+   "target_z": 0.7,
+   "steer_deg": 18.87,
+   "z": -0.01,
+   "side": "left",
+   "u": -0.433,
+   "steering": 75,
+   "support": 24
+  }
+ },
+ {
+  "index": 3,
+  "wall": 1794649067.127814,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.017,
+   "heading_deg": 32.1,
+   "target_u": 0.578,
+   "target_z": 0.7,
+   "steer_deg": 18.91,
+   "z": -0.0,
+   "side": "left",
+   "u": -0.433,
+   "steering": 75,
+   "support": 24
+  }
+ },
+ {
+  "index": 4,
+  "wall": 1794649067.259768,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.012,
+   "heading_deg": 31.7,
+   "target_u": 0.597,
+   "target_z": 0.7,
+   "steer_deg": 19.29,
+   "z": 0.0,
+   "side": "left",
+   "u": -0.433,
+   "steering": 75,
+   "support": 24
+  }
+ },
+ {
+  "index": 5,
+  "wall": 1794649067.3278832,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.013,
+   "heading_deg": 31.7,
+   "target_u": 0.587,
+   "target_z": 0.7,
+   "steer_deg": 19.09,
+   "z": -0.01,
+   "side": "left",
+   "u": -0.433,
+   "steering": 75,
+   "support": 24
+  }
+ },
+ {
+  "index": 6,
+  "wall": 1794649067.459682,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.008,
+   "heading_deg": 31.1,
+   "target_u": 0.608,
+   "target_z": 0.7,
+   "steer_deg": 19.5,
+   "z": 0.01,
+   "side": "left",
+   "u": -0.428,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 7,
+  "wall": 1794649067.527347,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.005,
+   "heading_deg": 30.3,
+   "target_u": 0.611,
+   "target_z": 0.7,
+   "steer_deg": 19.57,
+   "z": 0.01,
+   "side": "left",
+   "u": -0.428,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 8,
+  "wall": 1794649067.6593828,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.012,
+   "heading_deg": 30.8,
+   "target_u": 0.633,
+   "target_z": 0.7,
+   "steer_deg": 19.97,
+   "z": 0.0,
+   "side": "left",
+   "u": -0.431,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 9,
+  "wall": 1794649067.727445,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.012,
+   "heading_deg": 30.7,
+   "target_u": 0.636,
+   "target_z": 0.7,
+   "steer_deg": 20.03,
+   "z": 0.0,
+   "side": "left",
+   "u": -0.431,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 10,
+  "wall": 1794649067.8594162,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.014,
+   "heading_deg": 30.8,
+   "target_u": 0.643,
+   "target_z": 0.7,
+   "steer_deg": 20.14,
+   "z": 0.0,
+   "side": "left",
+   "u": -0.433,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 11,
+  "wall": 1794649067.927813,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.008,
+   "heading_deg": 30.0,
+   "target_u": 0.638,
+   "target_z": 0.7,
+   "steer_deg": 20.06,
+   "z": 0.01,
+   "side": "left",
+   "u": -0.433,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 12,
+  "wall": 1794649068.0597062,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.002,
+   "heading_deg": 30.0,
+   "target_u": 0.641,
+   "target_z": 0.7,
+   "steer_deg": 20.11,
+   "z": 0.02,
+   "side": "left",
+   "u": -0.436,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 13,
+  "wall": 1794649068.1278763,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.003,
+   "heading_deg": 29.4,
+   "target_u": 0.641,
+   "target_z": 0.7,
+   "steer_deg": 20.11,
+   "z": 0.03,
+   "side": "left",
+   "u": -0.436,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 14,
+  "wall": 1794649068.2594745,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.011,
+   "heading_deg": 28.2,
+   "target_u": 0.641,
+   "target_z": 0.7,
+   "steer_deg": 20.12,
+   "z": 0.05,
+   "side": "left",
+   "u": -0.436,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 15,
+  "wall": 1794649068.3274293,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.009,
+   "heading_deg": 28.1,
+   "target_u": 0.638,
+   "target_z": 0.7,
+   "steer_deg": 20.05,
+   "z": 0.04,
+   "side": "left",
+   "u": -0.438,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 16,
+  "wall": 1794649068.4597652,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.009,
+   "heading_deg": 27.7,
+   "target_u": 0.64,
+   "target_z": 0.7,
+   "steer_deg": 20.09,
+   "z": 0.05,
+   "side": "left",
+   "u": -0.441,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 17,
+  "wall": 1794649068.5274026,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.008,
+   "heading_deg": 28.0,
+   "target_u": 0.639,
+   "target_z": 0.7,
+   "steer_deg": 20.08,
+   "z": 0.05,
+   "side": "left",
+   "u": -0.443,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 18,
+  "wall": 1794649068.659841,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.006,
+   "heading_deg": 27.7,
+   "target_u": 0.644,
+   "target_z": 0.7,
+   "steer_deg": 20.17,
+   "z": 0.06,
+   "side": "left",
+   "u": -0.443,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 19,
+  "wall": 1794649068.7240005,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.008,
+   "heading_deg": 27.6,
+   "target_u": 0.651,
+   "target_z": 0.7,
+   "steer_deg": 20.29,
+   "z": 0.07,
+   "side": "left",
+   "u": -0.443,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 20,
+  "wall": 1794649068.7918155,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.0,
+   "heading_deg": 27.8,
+   "target_u": 0.652,
+   "target_z": 0.7,
+   "steer_deg": 20.3,
+   "z": 0.05,
+   "side": "left",
+   "u": -0.446,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 21,
+  "wall": 1794649068.8599954,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.004,
+   "heading_deg": 27.8,
+   "target_u": 0.658,
+   "target_z": 0.7,
+   "steer_deg": 20.4,
+   "z": 0.05,
+   "side": "left",
+   "u": -0.446,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 22,
+  "wall": 1794649068.9918349,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.017,
+   "heading_deg": 28.8,
+   "target_u": 0.661,
+   "target_z": 0.7,
+   "steer_deg": 20.46,
+   "z": 0.03,
+   "side": "left",
+   "u": -0.451,
+   "steering": 74,
+   "support": 24
+  }
+ },
+ {
+  "index": 23,
+  "wall": 1794649069.060165,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.009,
+   "heading_deg": 28.1,
+   "target_u": 0.659,
+   "target_z": 0.7,
+   "steer_deg": 20.42,
+   "z": 0.04,
+   "side": "left",
+   "u": -0.444,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 24,
+  "wall": 1794649069.191734,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.013,
+   "heading_deg": 27.8,
+   "target_u": 0.655,
+   "target_z": 0.7,
+   "steer_deg": 20.35,
+   "z": 0.04,
+   "side": "left",
+   "u": -0.449,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 25,
+  "wall": 1794649069.2597198,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.027,
+   "heading_deg": 28.1,
+   "target_u": 0.652,
+   "target_z": 0.7,
+   "steer_deg": 20.3,
+   "z": 0.03,
+   "side": "left",
+   "u": -0.454,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 26,
+  "wall": 1794649069.392219,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.037,
+   "heading_deg": 27.9,
+   "target_u": 0.654,
+   "target_z": 0.7,
+   "steer_deg": 20.33,
+   "z": 0.02,
+   "side": "left",
+   "u": -0.459,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 27,
+  "wall": 1794649069.4597514,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.034,
+   "heading_deg": 28.4,
+   "target_u": 0.655,
+   "target_z": 0.7,
+   "steer_deg": 20.34,
+   "z": 0.02,
+   "side": "left",
+   "u": -0.462,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 28,
+  "wall": 1794649069.5916176,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.026,
+   "heading_deg": 26.2,
+   "target_u": 0.654,
+   "target_z": 0.7,
+   "steer_deg": 20.33,
+   "z": 0.04,
+   "side": "left",
+   "u": -0.464,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 29,
+  "wall": 1794649069.6594381,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.01,
+   "heading_deg": 25.4,
+   "target_u": 0.652,
+   "target_z": 0.7,
+   "steer_deg": 20.3,
+   "z": 0.07,
+   "side": "left",
+   "u": -0.462,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 30,
+  "wall": 1794649069.7920885,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.008,
+   "heading_deg": 24.6,
+   "target_u": 0.656,
+   "target_z": 0.7,
+   "steer_deg": 20.36,
+   "z": 0.07,
+   "side": "left",
+   "u": -0.464,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 31,
+  "wall": 1794649069.8598268,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": 0.003,
+   "heading_deg": 21.5,
+   "target_u": 0.657,
+   "target_z": 0.7,
+   "steer_deg": 20.39,
+   "z": 0.1,
+   "side": "left",
+   "u": -0.462,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 32,
+  "wall": 1794649069.9919136,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.005,
+   "heading_deg": 21.8,
+   "target_u": 0.66,
+   "target_z": 0.7,
+   "steer_deg": 20.44,
+   "z": 0.09,
+   "side": "left",
+   "u": -0.464,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 33,
+  "wall": 1794649070.0598352,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.007,
+   "heading_deg": 21.8,
+   "target_u": 0.659,
+   "target_z": 0.7,
+   "steer_deg": 20.41,
+   "z": 0.09,
+   "side": "left",
+   "u": -0.467,
+   "steering": 74,
+   "support": 23
+  }
+ },
+ {
+  "index": 34,
+  "wall": 1794649070.1915467,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.007,
+   "heading_deg": 21.4,
+   "target_u": 0.659,
+   "target_z": 0.7,
+   "steer_deg": 20.41,
+   "z": 0.11,
+   "side": "left",
+   "u": -0.468,
+   "steering": 74,
+   "support": 22
+  }
+ },
+ {
+  "index": 35,
+  "wall": 1794649070.259827,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.012,
+   "heading_deg": 21.8,
+   "target_u": 0.656,
+   "target_z": 0.7,
+   "steer_deg": 20.36,
+   "z": 0.09,
+   "side": "left",
+   "u": -0.471,
+   "steering": 74,
+   "support": 22
+  }
+ },
+ {
+  "index": 36,
+  "wall": 1794649070.3917587,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.018,
+   "heading_deg": 22.1,
+   "target_u": 0.654,
+   "target_z": 0.7,
+   "steer_deg": 20.33,
+   "z": 0.1,
+   "side": "left",
+   "u": -0.477,
+   "steering": 74,
+   "support": 22
+  }
+ },
+ {
+  "index": 37,
+  "wall": 1794649070.4597633,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.012,
+   "heading_deg": 21.8,
+   "target_u": 0.651,
+   "target_z": 0.7,
+   "steer_deg": 20.28,
+   "z": 0.11,
+   "side": "left",
+   "u": -0.477,
+   "steering": 74,
+   "support": 22
+  }
+ },
+ {
+  "index": 38,
+  "wall": 1794649070.5918121,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.005,
+   "heading_deg": 22.7,
+   "target_u": 0.652,
+   "target_z": 0.7,
+   "steer_deg": 20.3,
+   "z": 0.12,
+   "side": "left",
+   "u": -0.477,
+   "steering": 74,
+   "support": 22
+  }
+ },
+ {
+  "index": 39,
+  "wall": 1794649070.659935,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Only left boundary visible",
+  "single": {
+   "offset": -0.008,
+   "heading_deg": 23.4,
+   "target_u": 0.649,
+   "target_z": 0.7,
+   "steer_deg": 20.25,
+   "z": 0.13,
+   "side": "left",
+   "u": -0.479,
+   "steering": 74,
+   "support": 22
+  }
+ }
+]

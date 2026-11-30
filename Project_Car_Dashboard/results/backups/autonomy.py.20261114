@@ -1,0 +1,293 @@
+"""Lane-following controller: one camera owner, bounded commands, explicit start."""
+import time
+import numpy as np
+
+SINGLE_LINE_S=1.5 # max time steering from one boundary after a two-boundary frame
+
+
+# Ground-plane model from a calibration frame (2026-11-12 13:42, car centred and
+# straight on a straight section; results/pi_logs/logs/run_20261112_134217_805_snapshot).
+# In 320x240 analysis pixels: horizon row, straight-ahead vanishing x, lane-width growth
+# per row, and the camera's lateral offset from the lane centre (lane widths).
+CAL=dict(yh=116.78,xv=169.74,k=4.2117,c0=0.0288,f=100.)
+LOOKAHEAD=.8      # lane widths ahead of the camera for the pursuit target
+REAR_OFFSET=.6    # assumed camera-to-rear-axle distance (lane widths)
+WHEELBASE=.6      # assumed wheelbase (lane widths)
+MARGIN=.25        # keep-off distance from a boundary (lane widths)
+MARGIN_GAIN=40.   # extra servo degrees per lane width inside the margin
+K_HEADING=1.2      # Stanley: servo deg per deg of lane heading (simulation-tuned)
+K_CROSS=1.2       # Stanley: atan gain on cross-track offset (lane widths)
+K_INTEGRAL=8.      # servo deg per (lane width * second) of persistent offset
+I_LIMIT=10.       # cap on the integral correction (servo deg)
+SMOOTH=.7         # weight of the newest frame in the offset/heading filter
+STEER_GAIN=3.0    # servo degrees per degree of pure-pursuit wheel angle (tuned on recorded runs)
+
+
+def to_ground(x,y):
+    """Analysis pixel -> (lateral U, forward Z) in lane widths; None above the horizon."""
+    d=y-CAL['yh']
+    if d<6:return None
+    return ((x-CAL['xv'])/(CAL['k']*d)-CAL['c0'],CAL['f']/CAL['k']/d)
+
+
+def ground_fit(path):
+    pts=[g for g in (to_ground(x,y) for x,y in path) if g]
+    if len(pts)<4:return None
+    u=np.array([p[0] for p in pts]);z=np.array([p[1] for p in pts])
+    deg=2 if z.max()-z.min()>.35 and len(pts)>=6 else 1
+    return np.polyfit(z,u,deg),float(z.min()),float(z.max())
+
+
+def pursuit_angle(centre_fit,left_u=None,right_u=None):
+    """Pure pursuit to the centreline point at LOOKAHEAD, plus a keep-off term when the
+    camera is within MARGIN of a boundary at the nearest observed row; returns servo angle."""
+    fit,zmin,zmax=centre_fit
+    zt=min(max(LOOKAHEAD,zmin),zmax+.3)   # at most 0.3 lane widths beyond observed support
+    ut=float(np.polyval(fit,zt));ld2=ut*ut+(zt+REAR_OFFSET)**2
+    delta=np.degrees(np.arctan(2*ut*WHEELBASE/ld2))
+    angle=94-STEER_GAIN*delta
+    # Inside the margin of a boundary: never steer toward it, and push away proportionally.
+    if right_u is not None and right_u<MARGIN:angle=max(angle,94)+MARGIN_GAIN*(MARGIN-right_u)
+    if left_u is not None and left_u>-MARGIN:angle=min(angle,94)-MARGIN_GAIN*(MARGIN+left_u)
+    return int(round(max(70,min(118,angle)))),ut,zt
+
+
+def stanley_angle(offset,heading_deg,left_u=None,right_u=None,bias=0.):
+    """offset: lane centre relative to camera (lane widths, + = centre to the right);
+    heading: lane direction relative to the car (deg, + = lane turns right)."""
+    delta=K_HEADING*heading_deg+np.degrees(np.arctan(K_CROSS*offset))+bias
+    angle=94-delta
+    if right_u is not None and right_u<MARGIN:angle=max(angle,94)+MARGIN_GAIN*(MARGIN-right_u)
+    if left_u is not None and left_u>-MARGIN:angle=min(angle,94)-MARGIN_GAIN*(MARGIN+left_u)
+    return int(round(max(70,min(118,angle))))
+
+
+def line_state(fit,zmin,zmax):
+    """Offset at the nearest observed row and heading from a straight fit over the
+    observed support (a quadratic's end slope is too noisy for heading)."""
+    near=min(zmax,zmin+.3)                  # heading AT the car, not the bend ahead
+    zs=np.linspace(zmin,max(near,zmin+.05),6);us=np.polyval(fit,zs)
+    slope=np.polyfit(zs,us,1)[0]
+    return float(us[0]),float(np.degrees(np.arctan(slope)))
+
+
+def steer_angle(error_px):
+    """94 = straight, larger = left, smaller = right; error >0 means lane centre is right."""
+    return int(round(max(70,min(118,94-error_px/160*55))))
+
+
+def detect_lane(frame):
+    """Track marking centres through image bands; fit only observed support."""
+    import cv2
+    import numpy as np
+    img=cv2.resize(frame,(320,240),interpolation=cv2.INTER_AREA)
+    gray=cv2.GaussianBlur(cv2.cvtColor(img,cv2.COLOR_BGR2GRAY),(3,3),0)
+    overlay=frame.copy();sx=frame.shape[1]/320;sy=frame.shape[0]/240
+    def result(valid,reason,**extra):
+        return dict(valid=valid,steering=94,reason=reason,overlay=overlay,**extra)
+    roi=gray[136:232]
+    low,high=np.percentile(roi,(5,95))
+    if high-low<35:return result(False,'Insufficient lane contrast')
+    dark=np.median(roi)>150
+    threshold=low+(.38 if dark else .62)*(high-low)
+    mask=(gray<threshold) if dark else (gray>threshold)
+    # Recover shaded/distant paint by local contrast, not one global cutoff.
+    kernel=cv2.getStructuringElement(cv2.MORPH_RECT,(41,9))
+    contrast=cv2.morphologyEx(gray,cv2.MORPH_BLACKHAT if dark else cv2.MORPH_TOPHAT,kernel)
+    mask |= (contrast>24) & ((gray<high-15) if dark else (gray>low+15))
+    # Each path is a sequence of measured (x,y) marking centres, not edges.
+    paths=[];finished=[]
+    for y in range(228,127,-4):
+        row=np.mean(mask[y-2:y+3],axis=0)>.6
+        changes=np.diff(np.r_[False,row,False].astype(int))
+        runs=[(a+b-1)/2 for a,b in zip(np.where(changes==1)[0],np.where(changes==-1)[0]) if 3<=b-a<=65 and a>3 and b<317]
+        next_paths=[]
+        for path in paths:
+            if path[-1][1]-y>24:
+                finished.append(path);continue
+            predicted=path[-1][0]
+            if len(path)>1:
+                predicted+=(path[-1][0]-path[-2][0])/(path[-1][1]-path[-2][1])*(y-path[-1][1])
+            matches=[x for x in runs if abs(x-predicted)<32 and abs(x-path[-1][0])<55]
+            if matches:next_paths.append(path+[(min(matches,key=lambda x:abs(x-predicted)),y)])
+            else:next_paths.append(path)
+        next_paths.extend([[(x,y)] for x in runs])
+        # Keep distinct tracks; duplicate starts must not crowd out the other side.
+        unique={}
+        for path in sorted(next_paths,key=lambda p:(len(p),p[0][1]-p[-1][1]),reverse=True):
+            key=(round(path[-1][0]/8),path[-1][1])
+            if key not in unique:unique[key]=path
+        paths=list(unique.values())[:40]
+    candidates=[];seen_windows=set()
+    # Fit overlapping local windows: a dash tip or a sharp bend must not
+    # invalidate every supported part of a long track.
+    for track in paths+finished:
+        for size in (5,8,12,20):
+            for start in range(max(0,len(track)-size)+1):
+                path=track[start:start+size]
+                key=tuple(path)
+                if key in seen_windows:continue
+                seen_windows.add(key)
+                if len(path)<5 or path[0][1]-path[-1][1]<16 or path[0][1]<148:continue
+                points=np.array(path);ys=points[:,1];xs=points[:,0]
+                fit=np.polyfit((ys-170)/70,xs,2)
+                residual=np.abs(np.polyval(fit,(ys-170)/70)-xs)
+                if np.max(np.abs(np.polyval(np.polyder(fit),(ys-170)/70)/70))>6 or np.max(residual)>8 or np.mean(residual)>3:continue
+                if len(path)==5 and (np.max(residual)>4 or np.mean(residual)>2):continue
+                candidates.append((path,fit))
+    best=None
+    left_candidates=[c for c in candidates if c[0][0][0]<160]
+    right_candidates=[c for c in candidates if c[0][0][0]>160]
+    for left,lf in left_candidates:
+        for right,rf in right_candidates:
+            near=min(left[0][1],right[0][1]);far=max(left[-1][1],right[-1][1])
+            if near<=far:continue
+            # Staggered dashes: at most 8 analysis pixels of continuation
+            # per side, only when the two observed ranges already overlap.
+            if near-far<16:
+                extension=(16-(near-far))/2
+                if extension>8:continue
+                near+=extension;far-=extension
+            ys=np.linspace(far,near,8);lx=np.polyval(lf,(ys-170)/70);rx=np.polyval(rf,(ys-170)/70);width=rx-lx
+            if not (np.all(width>45) and np.all(width<315) and lx[-1]<160<rx[-1]):continue
+            if width[0]>width[-1]*1.2 or np.any(np.abs(np.diff(width))>45):continue
+            score=len(left)+len(right)+(near-far)/8
+            if best is None or score>best[0]:best=(score,ys,lx,rx,left,right)
+    if best is None:
+        # Exactly one boundary: report it so the controller can steer away from it
+        # for a bounded time using a lane width measured moments earlier.
+        singles=[]
+        for side,group in (('left',left_candidates),('right',right_candidates)):
+            for path,fit in group:
+                g=ground_fit(path)
+                if g is not None:singles.append((len(path)+(path[0][1]-path[-1][1])/8,side,g,path))
+        singles.sort(key=lambda c:c[0],reverse=True)
+        sides={s[1] for s in singles[:3]}
+        if singles and len(sides)==1:
+            _,side,g,path=singles[0]
+            for px,py in path:cv2.circle(overlay,(int(px*sx),int(py*sy)),3,(0,0,255),-1)
+            # Lane centre is half a (calibrated, constant) lane width inside the boundary.
+            centre=(g[0]+np.array([0]*(len(g[0])-1)+[-.5 if side=='right' else .5]),g[1],g[2])
+            u_near=float(np.polyval(g[0],g[1]))
+            offset,heading=line_state(*centre)
+            angle=stanley_angle(offset,heading,u_near if side=='left' else None,u_near if side=='right' else None)
+            return result(False,'Only %s boundary visible'%side,single=dict(side=side,u=round(u_near,3),steering=angle,offset=round(offset,3),heading_deg=round(heading,1),support=len(path)))
+        return result(False,'Two supported lane tracks required')
+    _,ys,lx,rx,left,right=best
+    for path in (left,right):
+        draw_y=np.array([p[1] for p in path]);draw_fit=np.polyfit((draw_y-170)/70,[p[0] for p in path],2)
+        draw_x=np.polyval(draw_fit,(draw_y-170)/70)
+        points=np.array([(int(x*sx),int(y*sy)) for x,y in zip(draw_x,draw_y)],np.int32)
+        cv2.polylines(overlay,[points],False,(0,255,0),3)
+    for path in (left,right):
+        for x,y in path:cv2.circle(overlay,(int(x*sx),int(y*sy)),2,(0,200,255),-1)
+    # Look ahead inside jointly observed support, never invent a hidden boundary.
+    gl,gr=ground_fit(left),ground_fit(right)
+    if gl is None or gr is None:return result(False,'Lane geometry outside calibrated ground model')
+    zmin=max(gl[1],gr[1]);zmax=min(gl[2],gr[2])
+    if zmax<zmin:zmin,zmax=min(gl[1],gr[1]),max(gl[2],gr[2])
+    zs=np.linspace(zmin,zmax,6);width=np.polyval(gr[0],zs)-np.polyval(gl[0],zs)
+    if not (np.median(width)>=.5 and np.all(width>.35) and np.all(width<4)):return result(False,'Lane width %.2f not plausible'%float(np.median(width)))
+    # Normalise by the measured width: camera pitch changes scale U, not lane fractions.
+    scale=float(np.median(width))
+    centre=(np.polyfit(zs,(np.polyval(gl[0],zs)+np.polyval(gr[0],zs))/2/scale,1 if zmax-zmin<.35 else 2),zmin,zmax)
+    lu=float(np.polyval(gl[0],zmin))/scale;ru=float(np.polyval(gr[0],zmin))/scale
+    offset,heading=line_state(*centre)
+    angle=stanley_angle(offset,heading,lu,ru);ut,zt=offset,zmin
+    return dict(valid=True,steering=angle,reason='Both lane curves supported',overlay=overlay,
+                support_bands=[len(left),len(right)],lane=dict(offset=round(offset,3),heading_deg=round(heading,1),
+                width=round(float(np.median(width)),2),target_u=round(ut,3),target_z=round(zt,2),
+                left_u=round(lu,3),right_u=round(ru,3),z=round(zmin,2)))
+
+
+class Autopilot:
+    def __init__(self):
+        self.active=False;self.lease=0.;self.last_command=0.;self.pwm=50
+        self.recovery_since=None
+        self.status='Ready to select Automatic';self.streak=0;self.sample={};self.frame_at=0.
+        # Diagnostic trail: every start/pause/resume/stop with its exact cause.
+        self.events=[];self.event_count=0;self.started_at=None;self.commands_sent=0
+        self.last_lane=None;self.single_mode=False;self.filt=None;self.integral=0.;self.filt_at=None
+        self.trace=[];self.last_control={}
+    def record(self,kind,reason,now=None):
+        now=time.monotonic() if now is None else now
+        s=self.sample
+        event=dict(kind=kind,reason=reason,wall=time.time(),run_s=None if self.started_at is None else round(now-self.started_at,3),
+                   frame_age_s=round(now-self.frame_at,3),lease_age_s=round(now-self.lease,3),
+                   lane_valid=bool(s.get('valid')),lane_reason=s.get('reason'),steering=s.get('steering'),
+                   support=s.get('support_bands'),streak=self.streak,pwm=self.pwm,commands_sent=self.commands_sent)
+        self.event_count+=1;event['seq']=self.event_count
+        self.events.append(event);del self.events[:-50]
+        return event
+    def observe(self,sample,now=None):
+        self.sample=sample;self.frame_at=time.monotonic() if now is None else now
+        self.streak=self.streak+1 if sample.get('valid') else 0
+        lane=sample.get('lane')
+        if sample.get('valid') and lane and lane.get('width'):self.last_lane=dict(lane,at=self.frame_at)
+    def cancel(self,car,reason='Stopped',now=None):
+        if self.active:self.record('stop',reason,now)
+        self.active=False;self.recovery_since=None;self.status=reason;car.stop()
+    def start(self,car,pwm,now=None):
+        now=time.monotonic() if now is None else now
+        if not car.guarded:raise ValueError('Arduino watchdog required')
+        if type(pwm)!=int or not 1<=pwm<=80:raise ValueError('Automatic motor output must be 1-80 PWM')
+        if self.streak<3 or now-self.frame_at>.5:raise ValueError('Place camera over a clear marked lane before starting')
+        car.stop();self.filt=None;self.integral=0.;self.filt_at=None;self.pwm=pwm;self.lease=now;self.active=True;self.recovery_since=None;self.status='Following lane'
+        self.started_at=now;self.commands_sent=0;self.record('start','Operator start',now)
+    def filtered_angle(self,offset,heading,left_u=None,right_u=None,now=None):
+        # Exponential smoothing so one noisy frame cannot swing the wheels lock to lock.
+        now=time.monotonic() if now is None else now
+        if self.filt is None:self.filt=[offset,heading]
+        else:self.filt=[self.filt[0]+SMOOTH*(offset-self.filt[0]),self.filt[1]+SMOOTH*(heading-self.filt[1])]
+        # Integral of persistent offset cancels a constant bias (steering trim, camera yaw)
+        # that would otherwise make the car creep to one side. Bounded; reset on start.
+        dt=0. if self.filt_at is None else min(.3,max(0.,now-self.filt_at));self.filt_at=now
+        self.integral=max(-I_LIMIT,min(I_LIMIT,self.integral+K_INTEGRAL*self.filt[0]*dt))
+        self.last_control=dict(offset=round(self.filt[0],3),heading=round(self.filt[1],1),integral=round(self.integral,2))
+        return stanley_angle(self.filt[0],self.filt[1],left_u,right_u,self.integral)
+    def single_steering(self,now):
+        """Steer away from the one visible boundary, only shortly after a two-boundary frame."""
+        single=self.sample.get('single');ref=self.last_lane
+        if not single or not ref or now-ref['at']>SINGLE_LINE_S:return None
+        previous=ref.get(single['side']+'_u')
+        # Same calibrated, width-normalised units as the stored two-boundary frame.
+        if previous is None or abs(single['u']/ref['width']-previous)>.35:return None  # side identity not confirmed
+        side=single['side'];u=single['u']/ref['width']
+        return self.filtered_angle(single['offset'],single['heading_deg'],u if side=='left' else None,u if side=='right' else None,now)
+    def heartbeat(self,now=None):
+        if self.active:self.lease=time.monotonic() if now is None else now
+    def tick(self,car,now=None):
+        now=time.monotonic() if now is None else now
+        if not self.active:return
+        if now-self.lease>.8:self.cancel(car,'Stopped: app heartbeat lost',now);return
+        if now-self.frame_at>.5:
+            self.cancel(car,'Stopped: camera stale',now);return
+        target=None
+        if not self.sample.get('valid') and self.recovery_since is None:
+            target=self.single_steering(now)
+            if target is not None:
+                if not self.single_mode:self.single_mode=True;self.record('single','Steering from '+self.sample['single']['side']+' boundary only',now)
+                self.status='Following one boundary (max %.1f s)'%SINGLE_LINE_S
+        if target is None and self.single_mode and self.sample.get('valid'):
+            self.single_mode=False;self.record('resume','Both boundaries visible again',now);self.status='Following lane'
+        if target is None and (not self.sample.get('valid') or self.recovery_since is not None):
+            self.single_mode=False
+            if self.recovery_since is None:
+                self.recovery_since=now;car.stop();self.record('pause','Lane invalid: '+str(self.sample.get('reason')),now)
+            if now-self.recovery_since>=2:
+                self.cancel(car,'Stopped: lane recovery timed out',now);return
+            if not self.sample.get('valid') or self.streak<3:
+                self.status='Paused: reacquiring lane (motors stopped)';return
+            self.recovery_since=None;self.status='Following lane';self.record('resume','Lane reacquired',now)
+        
+        if now-self.last_command<.12:return
+        if target is None:
+            lane=self.sample.get('lane')
+            target=self.filtered_angle(lane['offset'],lane['heading_deg'],lane['left_u'],lane['right_u'],now) if lane else self.sample['steering']
+        angle=max(car.steering-5,min(car.steering+5,target))
+        car.command(dict(action='drive',direction='forward',pwm=self.pwm,steering=angle,sent_at=time.time()+getattr(car,'clock_offset',0)))
+        self.trace.append(dict(t=round(now-(self.started_at or now),2),target=target,angle=angle,pwm=self.pwm,
+                               single=self.single_mode,**self.last_control));del self.trace[:-400]
+        self.last_command=now;self.commands_sent+=1
+    def state(self):
+        return dict(active=self.active,status=self.status,lane_valid=self.streak>=3 and time.monotonic()-self.frame_at<.5,steering=self.sample.get('steering',94),pwm=self.pwm,reason=self.sample.get('reason','Waiting for camera'))

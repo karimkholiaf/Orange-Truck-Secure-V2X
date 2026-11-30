@@ -1,0 +1,291 @@
+# do run_units.do 
+# Model Technology ModelSim SE vcom 6.3a Compiler 2007.06 Jun 25 2007
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Loading package numeric_std
+# -- Loading package gcm_pkg
+# -- Compiling entity gcm_units_tb
+# -- Compiling architecture test of gcm_units_tb
+# -- Loading entity gf128_mul
+# Model Technology ModelSim SE vcom 6.3a Compiler 2007.06 Jun 25 2007
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Compiling entity aes128_tb
+# -- Compiling architecture behavioral of aes128_tb
+# Model Technology ModelSim SE vcom 6.3a Compiler 2007.06 Jun 25 2007
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Compiling entity key_expansion_tb
+# -- Compiling architecture behavioral of key_expansion_tb
+# Model Technology ModelSim SE vcom 6.3a Compiler 2007.06 Jun 25 2007
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Compiling entity mixcolumns_tb
+# -- Compiling architecture behavioral of mixcolumns_tb
+# vsim -novopt work.gcm_units_tb 
+# //  ModelSim SE 6.3a Jun 25 2007 
+# //
+# //  Copyright 1991-2007 Mentor Graphics Corporation
+# //              All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND 
+# //  PROPRIETARY INFORMATION WHICH IS THE PROPERTY
+# //  OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# //  AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading std.standard
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.gcm_pkg(body)
+# Refreshing C:\Users\Keam5\Desktop\college apps\Grad Project\Grad2\AES GCM\work.gcm_units_tb(test)
+# -- Loading package standard
+# -- Compiling architecture test of gcm_units_tb
+# -- Loading package std_logic_1164
+# -- Loading package numeric_std
+# -- Loading package gcm_pkg
+# -- Loading entity gcm_units_tb
+# -- Loading entity gf128_mul
+# Loading work.gcm_units_tb(test)
+# Loading work.gf128_mul(rtl)
+# ** Note: PASS inc32, padding and block-byte count
+#    Time: 16 ns  Iteration: 0  Instance: /gcm_units_tb
+# ** Warning: (vsim-WLF-5000) Log file vsim.wlf currently in use.
+# File in use by: Keam5  Hostname: XEAM  ProcessID: 1612
+#           Attempting to use alternate file "./wlft9kd3f5".
+# ** Warning: (vsim-WLF-5001) Could not open log file vsim.wlf.  Using ./wlft9kd3f5 instead.
+# ** Note: PASS GF128 known product, zero, identity, 128-cycle latency
+#    Time: 3916 ns  Iteration: 0  Instance: /gcm_units_tb
+# vsim -novopt work.aes128_tb 
+# Loading std.standard
+# Loading ieee.std_logic_1164(body)
+# Refreshing C:\Users\Keam5\Desktop\college apps\Grad Project\Grad2\AES GCM\work.aes128_tb(behavioral)
+# -- Loading package standard
+# -- Compiling architecture behavioral of aes128_tb
+# -- Loading package std_logic_1164
+# -- Loading entity aes128_tb
+# Loading work.aes128_tb(behavioral)
+# Loading work.aes128(struct)
+# Loading ieee.numeric_std(body)
+# Loading work.aes_control(fsm)
+# Loading work.sub_byte(behavioral)
+# Loading work.shift_rows(behavioral)
+# Loading work.mixcolumns(rtl)
+# Loading work.key_expansion(rtl)
+# Loading work.add_round_key(behavioral)
+# Loading ieee.std_logic_arith(body)
+# Loading work.reg(rtl)
+# ** Warning: (vsim-WLF-5000) Log file vsim.wlf currently in use.
+# File in use by: Keam5  Hostname: XEAM  ProcessID: 1612
+#           Attempting to use alternate file "./wlftf0zdcb".
+# ** Warning: (vsim-WLF-5001) Could not open log file vsim.wlf.  Using ./wlftf0zdcb instead.
+# ** Warning: ** Warning: (vsim-WLF-5001) Could not open log file vsim.wlf.  Using ./wlftf0zdcb instead.
+# NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_sb
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ns  Iteration: 0  Instance: /aes128_tb/uut/u_ctrl
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /aes128_tb/uut/u_key/u_sbox
+# ** Note: FIPS-197 App.B  :  Plaintext  = 3243f6a8885a308d313198a2e0370734
+#    Time: 136 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.B  :  Key        = 2b7e151628aed2a6abf7158809cf4f3c
+#    Time: 136 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.B  :  Ciphertext = 3925841d02dc09fbdc118597196a0b32
+#    Time: 136 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.B  :  Expected   = 3925841d02dc09fbdc118597196a0b32
+#    Time: 136 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.B  :  PASS
+#    Time: 136 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.C.1:  Plaintext  = 00112233445566778899aabbccddeeff
+#    Time: 276 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.C.1:  Key        = 000102030405060708090a0b0c0d0e0f
+#    Time: 276 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.C.1:  Ciphertext = 69c4e0d86a7b0430d8cdb78070b4c55a
+#    Time: 276 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.C.1:  Expected   = 69c4e0d86a7b0430d8cdb78070b4c55a
+#    Time: 276 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: FIPS-197 App.C.1:  PASS
+#    Time: 276 ns  Iteration: 0  Instance: /aes128_tb
+# ** Note: Simulation finished
+#    Time: 306 ns  Iteration: 0  Instance: /aes128_tb
+# vsim -novopt work.key_expansion_tb 
+# Loading std.standard
+# Loading ieee.std_logic_1164(body)
+# Refreshing C:\Users\Keam5\Desktop\college apps\Grad Project\Grad2\AES GCM\work.key_expansion_tb(behavioral)
+# -- Loading package standard
+# -- Compiling architecture behavioral of key_expansion_tb
+# -- Loading package std_logic_1164
+# -- Loading entity key_expansion_tb
+# Loading work.key_expansion_tb(behavioral)
+# Loading work.key_expansion(rtl)
+# Loading ieee.numeric_std(body)
+# Loading work.sub_byte(behavioral)
+# ** Warning: (vsim-WLF-5000) Log file vsim.wlf currently in use.
+# File in use by: Keam5  Hostname: XEAM  ProcessID: 1612
+#           Attempting to use alternate file "./wlftwvqvi1".
+# ** Warning: (vsim-WLF-5001) Could not open log file vsim.wlf.  Using ./wlftwvqvi1 instead.
+# ** Warning: ** Warning: (vsim-WLF-5001) Could not open log file vsim.wlf.  Using ./wlftwvqvi1 instead.
+# NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /key_expansion_tb/uut/u_sbox
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /key_expansion_tb/uut/u_sbox
+# ** Note: Round 1 key = a0fafe1788542cb123a339392a6c7605  PASS
+#    Time: 20 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 2 key = f2c295f27a96b9435935807a7359f67f  PASS
+#    Time: 30 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 3 key = 3d80477d4716fe3e1e237e446d7a883b  PASS
+#    Time: 40 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 4 key = ef44a541a8525b7fb671253bdb0bad00  PASS
+#    Time: 50 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 5 key = d4d1c6f87c839d87caf2b8bc11f915bc  PASS
+#    Time: 60 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 6 key = 6d88a37a110b3efddbf98641ca0093fd  PASS
+#    Time: 70 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 7 key = 4e54f70e5f5fc9f384a64fb24ea6dc4f  PASS
+#    Time: 80 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 8 key = ead27321b58dbad2312bf5607f8d292f  PASS
+#    Time: 90 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 9 key = ac7766f319fadc2128d12941575c006e  PASS
+#    Time: 100 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Round 10 key = d014f9a8c9ee2589e13f0cc8b6630ca6  PASS
+#    Time: 110 ns  Iteration: 0  Instance: /key_expansion_tb
+# ** Note: Key expansion: all 10 round keys match FIPS-197 Appendix A.1
+#    Time: 110 ns  Iteration: 0  Instance: /key_expansion_tb
+# vsim -novopt work.mixcolumns_tb 
+# Loading std.standard
+# Loading ieee.std_logic_1164(body)
+# Refreshing C:\Users\Keam5\Desktop\college apps\Grad Project\Grad2\AES GCM\work.mixcolumns_tb(behavioral)
+# -- Loading package standard
+# -- Compiling architecture behavioral of mixcolumns_tb
+# -- Loading package std_logic_1164
+# -- Loading entity mixcolumns_tb
+# Loading work.mixcolumns_tb(behavioral)
+# Loading ieee.numeric_std(body)
+# Loading work.mixcolumns(rtl)
+# ** Note: Test 1  in  = d4bf5d30e0b452aeb84111f11e2798e5
+#    Time: 20 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Warning: (vsim-WLF-5000) Log file vsim.wlf currently in use.
+# File in use by: Keam5  Hostname: XEAM  ProcessID: 1612
+#           Attempting to use alternate file "./wlftya409r".
+# ** Warning: (vsim-WLF-5001) Could not open log file vsim.wlf.  Using ./wlftya409r instead.
+# ** Note: Test 1  out = 046681e5e0cb199a48f8d37a2806264c
+#    Time: 20 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 1  PASS
+#    Time: 20 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 2  in  = 00112233445566778899aabbccddeeff
+#    Time: 40 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 2  out = 2277005566334411aaff88ddeebbcc99
+#    Time: 40 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 2  PASS
+#    Time: 40 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 3  in  = db135345f20a225c01010101c6c6c6c6
+#    Time: 60 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 3  out = 8e4da1bc9fdc589d01010101c6c6c6c6
+#    Time: 60 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Test 3  PASS
+#    Time: 60 ns  Iteration: 0  Instance: /mixcolumns_tb
+# ** Note: Mix Columns simulation finished
+#    Time: 60 ns  Iteration: 0  Instance: /mixcolumns_tb

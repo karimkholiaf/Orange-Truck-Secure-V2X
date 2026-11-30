@@ -1,0 +1,478 @@
+[
+ {
+  "index": 0,
+  "wall": 1794482589.7577562,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 1,
+  "wall": 1794482589.8208365,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 2,
+  "wall": 1794482589.8890748,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 3,
+  "wall": 1794482589.9565473,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 4,
+  "wall": 1794482590.0196226,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 5,
+  "wall": 1794482590.0898936,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 6,
+  "wall": 1794482590.1578429,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 7,
+  "wall": 1794482590.2222736,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 8,
+  "wall": 1794482590.2887006,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 9,
+  "wall": 1794482590.357512,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   8
+  ]
+ },
+ {
+  "index": 10,
+  "wall": 1794482590.491381,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   12
+  ]
+ },
+ {
+  "index": 11,
+  "wall": 1794482590.558559,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   12
+  ]
+ },
+ {
+  "index": 12,
+  "wall": 1794482590.6916778,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   12
+  ]
+ },
+ {
+  "index": 13,
+  "wall": 1794482590.755544,
+  "active": true,
+  "valid": true,
+  "steering": 82,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   14
+  ]
+ },
+ {
+  "index": 14,
+  "wall": 1794482590.892372,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   14
+  ]
+ },
+ {
+  "index": 15,
+  "wall": 1794482590.9609158,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   14
+  ]
+ },
+ {
+  "index": 16,
+  "wall": 1794482591.0943613,
+  "active": true,
+  "valid": true,
+  "steering": 84,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   9,
+   15
+  ]
+ },
+ {
+  "index": 17,
+  "wall": 1794482591.157397,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   15
+  ]
+ },
+ {
+  "index": 18,
+  "wall": 1794482591.2900014,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   15
+  ]
+ },
+ {
+  "index": 19,
+  "wall": 1794482591.3555226,
+  "active": true,
+  "valid": true,
+  "steering": 81,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   17
+  ]
+ },
+ {
+  "index": 20,
+  "wall": 1794482591.4236643,
+  "active": true,
+  "valid": true,
+  "steering": 81,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   17
+  ]
+ },
+ {
+  "index": 21,
+  "wall": 1794482591.4915042,
+  "active": true,
+  "valid": true,
+  "steering": 81,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   17
+  ]
+ },
+ {
+  "index": 22,
+  "wall": 1794482591.6242678,
+  "active": true,
+  "valid": true,
+  "steering": 81,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   18
+  ]
+ },
+ {
+  "index": 23,
+  "wall": 1794482591.6908414,
+  "active": true,
+  "valid": true,
+  "steering": 81,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   18
+  ]
+ },
+ {
+  "index": 24,
+  "wall": 1794482591.824394,
+  "active": true,
+  "valid": true,
+  "steering": 81,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   19
+  ]
+ },
+ {
+  "index": 25,
+  "wall": 1794482591.8920267,
+  "active": true,
+  "valid": true,
+  "steering": 82,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   20
+  ]
+ },
+ {
+  "index": 26,
+  "wall": 1794482592.0238287,
+  "active": true,
+  "valid": true,
+  "steering": 82,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   20
+  ]
+ },
+ {
+  "index": 27,
+  "wall": 1794482592.0936553,
+  "active": true,
+  "valid": true,
+  "steering": 82,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   20
+  ]
+ },
+ {
+  "index": 28,
+  "wall": 1794482592.2261431,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   20
+  ]
+ },
+ {
+  "index": 29,
+  "wall": 1794482592.2951713,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   8,
+   20
+  ]
+ },
+ {
+  "index": 30,
+  "wall": 1794482592.4244497,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   7,
+   20
+  ]
+ },
+ {
+  "index": 31,
+  "wall": 1794482592.4921272,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   7,
+   20
+  ]
+ },
+ {
+  "index": 32,
+  "wall": 1794482592.624338,
+  "active": true,
+  "valid": true,
+  "steering": 83,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   7,
+   20
+  ]
+ },
+ {
+  "index": 33,
+  "wall": 1794482592.690232,
+  "active": true,
+  "valid": true,
+  "steering": 91,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   5,
+   20
+  ]
+ },
+ {
+  "index": 34,
+  "wall": 1794482592.8236346,
+  "active": true,
+  "valid": true,
+  "steering": 92,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   5,
+   20
+  ]
+ },
+ {
+  "index": 35,
+  "wall": 1794482592.8900003,
+  "active": true,
+  "valid": true,
+  "steering": 92,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   5,
+   20
+  ]
+ },
+ {
+  "index": 36,
+  "wall": 1794482593.02111,
+  "active": true,
+  "valid": true,
+  "steering": 92,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   5,
+   20
+  ]
+ },
+ {
+  "index": 37,
+  "wall": 1794482593.0892007,
+  "active": true,
+  "valid": true,
+  "steering": 93,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   5,
+   20
+  ]
+ },
+ {
+  "index": 38,
+  "wall": 1794482593.2249358,
+  "active": true,
+  "valid": true,
+  "steering": 93,
+  "reason": "Both lane curves supported",
+  "support_bands": [
+   5,
+   20
+  ]
+ },
+ {
+  "index": 39,
+  "wall": 1794482593.289065,
+  "active": true,
+  "valid": false,
+  "steering": 94,
+  "reason": "Two supported lane tracks required"
+ }
+]

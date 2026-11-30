@@ -1,0 +1,21 @@
+{
+  "connection": "ssh",
+  "ssh_host": "autonomous-project-car",
+  "remote_directory": "/home/uav/grad/project-car-dashboard",
+  "remote_python": "/home/uav/grad/venv/bin/python",
+  "agent": {
+    "role": "car",
+    "arduino_port": "/dev/ttyACM0",
+    "camera": true,
+    "camera_index": 0,
+    "radio_enabled": false,
+    "esp_port": "/dev/ttyUSB0",
+    "node": 1,
+    "peer": 2,
+    "key_id": 1,
+    "key_file": "/home/uav/grad/private/pair.key",
+    "state_file": "/home/uav/grad/private/car.sqlite",
+    "hps_port": 8765,
+    "allow_model": false
+  }
+}

@@ -1,0 +1,1612 @@
+[
+  {
+    "file": "0000.jpg",
+    "valid": true,
+    "armed": false,
+    "pwm": 0,
+    "status": "Ready to select Automatic"
+  },
+  {
+    "file": "0001.jpg",
+    "valid": true,
+    "armed": false,
+    "pwm": 0,
+    "status": "Ready to select Automatic"
+  },
+  {
+    "file": "0002.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0003.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0004.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0005.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0006.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0007.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0008.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0009.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0010.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0011.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0012.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0013.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0014.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0015.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0016.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0017.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0018.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0019.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0020.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0021.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0022.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0023.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0024.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0025.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0026.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0027.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0028.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0029.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0030.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0031.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0032.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0033.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0034.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0035.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0036.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0037.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0038.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0039.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0040.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0041.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0042.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0043.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0044.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0045.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0046.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0047.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0048.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0049.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0050.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0051.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0052.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0053.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0054.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0055.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0056.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0057.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0058.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0059.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0060.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0061.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0062.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0063.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0064.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0065.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0066.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0067.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0068.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0069.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0070.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0071.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0072.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0073.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0074.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0075.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0076.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0077.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0078.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0079.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0080.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0081.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0082.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0083.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0084.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0085.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0086.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0087.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0088.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0089.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0090.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0091.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0092.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0093.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0094.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0095.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0096.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0097.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0098.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0099.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0100.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0101.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0102.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0103.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0104.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0105.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0106.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0107.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0108.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0109.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0110.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0111.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0112.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0113.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0114.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0115.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0116.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0117.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0118.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0119.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0120.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0121.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0122.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0123.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0124.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0125.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0126.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0127.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0128.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0129.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0130.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0131.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0132.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0133.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0134.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0135.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0136.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0137.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0138.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0139.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0140.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0141.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0142.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0143.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0144.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0145.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0146.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0147.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0148.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0149.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0150.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0151.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0152.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0153.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0154.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0155.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0156.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0157.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0158.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0159.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0160.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0161.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0162.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0163.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0164.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0165.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0166.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0167.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0168.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0169.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0170.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0171.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0172.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0173.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0174.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0175.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0176.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0177.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0178.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0179.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0180.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0181.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0182.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0183.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0184.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0185.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0186.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0187.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0188.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0189.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0190.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0191.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0192.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0193.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0194.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0195.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0196.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0197.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0198.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0199.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0200.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0201.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0202.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0203.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0204.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0205.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0206.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0207.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0208.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0209.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0210.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0211.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0212.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0213.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0214.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0215.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0216.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0217.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0218.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0219.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0220.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0221.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0222.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0223.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0224.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0225.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0226.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0227.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0228.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  },
+  {
+    "file": "0229.jpg",
+    "valid": true,
+    "armed": true,
+    "pwm": 50,
+    "status": "Following lane"
+  }
+]

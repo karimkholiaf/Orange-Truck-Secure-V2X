@@ -1,0 +1,139 @@
+gcc -std=gnu89 -fcommon -O2 -o obj/assess.o -c ./src/assess.c
+gcc -std=gnu89 -fcommon -O2 -o obj/frequency.o -c -Wall ./src/frequency.c
+gcc -std=gnu89 -fcommon -O2 -o obj/blockFrequency.o -c -Wall ./src/blockFrequency.c
+gcc -std=gnu89 -fcommon -O2 -o obj/cusum.o -c -Wall ./src/cusum.c
+gcc -std=gnu89 -fcommon -O2 -o obj/runs.o -c -Wall ./src/runs.c
+gcc -std=gnu89 -fcommon -O2 -o obj/longestRunOfOnes.o -c -Wall ./src/longestRunOfOnes.c
+gcc -std=gnu89 -fcommon -O2 -o obj/serial.o -c -Wall ./src/serial.c
+gcc -std=gnu89 -fcommon -O2 -o obj/rank.o -c -Wall ./src/rank.c
+gcc -std=gnu89 -fcommon -O2 -o obj/discreteFourierTransform.o -c -Wall ./src/discreteFourierTransform.c
+gcc -std=gnu89 -fcommon -O2 -o obj/nonOverlappingTemplateMatchings.o -c -Wall ./src/nonOverlappingTemplateMatchings.c
+gcc -std=gnu89 -fcommon -O2 -o obj/overlappingTemplateMatchings.o -c -Wall ./src/overlappingTemplateMatchings.c
+gcc -std=gnu89 -fcommon -O2 -o obj/universal.o -c -Wall ./src/universal.c
+gcc -std=gnu89 -fcommon -O2 -o obj/approximateEntropy.o -c -Wall ./src/approximateEntropy.c
+gcc -std=gnu89 -fcommon -O2 -o obj/randomExcursions.o -c -Wall ./src/randomExcursions.c
+gcc -std=gnu89 -fcommon -O2 -o obj/randomExcursionsVariant.o -c -Wall ./src/randomExcursionsVariant.c
+gcc -std=gnu89 -fcommon -O2 -o obj/linearComplexity.o -c -Wall ./src/linearComplexity.c
+gcc -std=gnu89 -fcommon -O2 -o obj/dfft.o -c -Wall ./src/dfft.c
+gcc -std=gnu89 -fcommon -O2 -o obj/cephes.o -c -Wall ./src/cephes.c
+gcc -std=gnu89 -fcommon -O2 -o obj/matrix.o -c -Wall ./src/matrix.c
+gcc -std=gnu89 -fcommon -O2 -o obj/utilities.o -c -Wall ./src/utilities.c
+gcc -std=gnu89 -fcommon -O2 -o obj/generators.o -c -Wall ./src/generators.c
+gcc -std=gnu89 -fcommon -O2 -o obj/genutils.o -c -Wall ./src/genutils.c
+gcc -std=gnu89 -fcommon -O2 -o assess ./obj/assess.o ./obj/frequency.o ./obj/blockFrequency.o ./obj/cusum.o ./obj/runs.o ./obj/longestRunOfOnes.o ./obj/serial.o ./obj/rank.o ./obj/discreteFourierTransform.o ./obj/nonOverlappingTemplateMatchings.o ./obj/overlappingTemplateMatchings.o ./obj/universal.o ./obj/approximateEntropy.o ./obj/randomExcursions.o ./obj/randomExcursionsVariant.o ./obj/linearComplexity.o ./obj/dfft.o ./obj/cephes.o ./obj/matrix.o ./obj/utilities.o ./obj/generators.o ./obj/genutils.o -lm
+./src/assess.c: In function â€˜partitionResultFileâ€™:
+./src/assess.c:173:33: warning: ignoring return value of â€˜fscanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  173 |                                 fscanf(fp[numOfFiles], "%f", &c);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/assess.c: In function â€˜computeMetricsâ€™:
+./src/assess.c:313:25: warning: ignoring return value of â€˜fscanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  313 |                         fscanf(fp, "%f", &c);
+      |                         ^~~~~~~~~~~~~~~~~~~~
+./src/assess.c:339:25: warning: ignoring return value of â€˜fscanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  339 |                         fscanf(fp, "%f", &c);
+      |                         ^~~~~~~~~~~~~~~~~~~~
+./src/cusum.c: In function â€˜CumulativeSumsâ€™:
+./src/cusum.c:33:20: warning: â€˜zâ€™ may be used uninitialized [-Wmaybe-uninitialized]
+   33 |         for ( k=(-n/z+1)/4; k<=(n/z-1)/4; k++ ) {
+      |                  ~~^~
+./src/cusum.c:15:38: note: â€˜zâ€™ was declared here
+   15 |         int             S, sup, inf, z, zrev, k;
+      |                                      ^
+./src/cusum.c:60:20: warning: â€˜zrevâ€™ may be used uninitialized [-Wmaybe-uninitialized]
+   60 |         for ( k=(-n/zrev+1)/4; k<=(n/zrev-1)/4; k++ ) {
+      |                  ~~^~~~~
+./src/cusum.c:15:41: note: â€˜zrevâ€™ was declared here
+   15 |         int             S, sup, inf, z, zrev, k;
+      |                                         ^~~~
+./src/nonOverlappingTemplateMatchings.c: In function â€˜NonOverlappingTemplateMatchingsâ€™:
+./src/nonOverlappingTemplateMatchings.c:24:37: warning: variable â€˜nuâ€™ set but not used [-Wunused-but-set-variable]
+   24 |         unsigned int    bit, W_obs, nu[6], *Wj = NULL;
+      |                                     ^~
+./src/nonOverlappingTemplateMatchings.c:86:33: warning: ignoring return value of â€˜fscanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+   86 |                                 fscanf(fp, "%d", &bit);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~
+./src/matrix.c: In function â€˜find_unit_element_and_swapâ€™:
+./src/matrix.c:69:17: warning: this â€˜whileâ€™ clause does not guard... [-Wmisleading-indentation]
+   69 |                 while ( (index < M) && (A[index][i] == 0) )
+      |                 ^~~~~
+./src/matrix.c:71:25: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the â€˜whileâ€™
+   71 |                         if ( index < M )
+      |                         ^~
+./src/matrix.c:76:17: warning: this â€˜whileâ€™ clause does not guard... [-Wmisleading-indentation]
+   76 |                 while ( (index >= 0) && (A[index][i] == 0) )
+      |                 ^~~~~
+./src/matrix.c:78:25: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the â€˜whileâ€™
+   78 |                         if ( index >= 0 )
+      |                         ^~
+./src/utilities.c: In function â€˜displayGeneratorOptionsâ€™:
+./src/utilities.c:27:9: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+   27 |         scanf("%d", &option);
+      |         ^~~~~~~~~~~~~~~~~~~~
+./src/utilities.c: In function â€˜generatorOptionsâ€™:
+./src/utilities.c:46:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+   46 |                                 scanf("%s", file);
+      |                                 ^~~~~~~~~~~~~~~~~
+./src/utilities.c: In function â€˜chooseTestsâ€™:
+./src/utilities.c:118:9: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  118 |         scanf("%d", &testVector[0]);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:131:25: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  131 |                         scanf("%1d", &testVector[i]);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c: In function â€˜fixParametersâ€™:
+./src/utilities.c:166:17: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  166 |                 scanf("%1d", &testid);
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:174:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  174 |                                 scanf("%d", &tp.blockFrequencyBlockLength);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:183:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  183 |                                 scanf("%d", &tp.nonOverlappingTemplateBlockLength);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:192:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  192 |                                 scanf("%d", &tp.overlappingTemplateBlockLength);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:201:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  201 |                                 scanf("%d", &tp.approximateEntropyBlockLength);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:210:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  210 |                                 scanf("%d", &tp.serialBlockLength);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c:219:33: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  219 |                                 scanf("%d", &tp.linearComplexitySequenceLength);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/utilities.c: In function â€˜fileBasedBitStreamsâ€™:
+./src/utilities.c:238:9: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  238 |         scanf("%1d", &mode);
+      |         ^~~~~~~~~~~~~~~~~~~
+./src/utilities.c: In function â€˜openOutputStreamsâ€™:
+./src/utilities.c:407:9: warning: ignoring return value of â€˜scanfâ€™ declared with attribute â€˜warn_unused_resultâ€™ [-Wunused-result]
+  407 |         scanf("%d", &numOfBitStreams);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./src/generators.c: In function â€˜lcgâ€™:
+./src/generators.c:48:28: warning: variable â€˜counterâ€™ set but not used [-Wunused-but-set-variable]
+   48 |         int             i, counter;
+      |                            ^~~~~~~
+./src/genutils.c: In function â€˜Multâ€™:
+./src/genutils.c:175:34: warning: variable â€˜LAâ€™ set but not used [-Wunused-but-set-variable]
+  175 |         int             i, j, k, LA;
+      |                                  ^~
+./src/genutils.c:187:24: warning: â€˜kâ€™ may be used uninitialized [-Wmaybe-uninitialized]
+  187 |                 A[--k] = (BYTE)(result >> 8);
+      |                 ~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+./src/genutils.c:175:31: note: â€˜kâ€™ was declared here
+  175 |         int             i, j, k, LA;
+      |                               ^
+In file included from /usr/include/string.h:580,
+                 from ./src/../include/genutils.h:7,
+                 from ./src/genutils.c:10:
+In function â€˜memsetâ€™,
+    inlined from â€˜DivModâ€™ at ./src/genutils.c:402:4:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: warning: â€˜__builtin_memsetâ€™ specified size between 18446744071562067969 and 18446744073709551615 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: warning: â€˜__builtin_memsetâ€™ specified size between 18446744071562067969 and 18446744073709551615 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: warning: â€˜__builtin_memsetâ€™ specified size between 18446744071562067969 and 18446744073709551615 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:10: warning: â€˜__builtin_memsetâ€™ specified size between 18446744071562067969 and 18446744073709551615 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]

@@ -1,0 +1,50 @@
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSXFC6D6F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY aes_gcm_core
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_1993
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_pkg.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/add_round_key_behavioral.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/aes_control_fsm.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/aes_round_select.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/aes_state_register.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/key_expansion_rtl.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/mixcolumns_rtl.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/shift_rows_behavioral.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/aes/sub_byte_behavioral.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_context.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_counter.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_hash_accumulator.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_output_buffer.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_payload.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_scheduler.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gcm_tag.vhd"
+set_global_assignment -name VHDL_FILE "../rtl/gcm/gf128_mul.vhd"
+set_global_assignment -name BDF_FILE aes128.bdf
+set_global_assignment -name BDF_FILE aes_gcm_core.bdf
+set_global_assignment -name SDC_FILE core.sdc
+set_instance_assignment -name VIRTUAL_PIN ON -to rst
+set_instance_assignment -name VIRTUAL_PIN ON -to start
+set_instance_assignment -name VIRTUAL_PIN ON -to decrypt
+set_instance_assignment -name VIRTUAL_PIN ON -to key[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to iv[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to aad_bytes[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to text_bytes[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to tag_in[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to data_in[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to in_valid
+set_instance_assignment -name VIRTUAL_PIN ON -to out_ready
+set_instance_assignment -name VIRTUAL_PIN ON -to ready
+set_instance_assignment -name VIRTUAL_PIN ON -to in_ready
+set_instance_assignment -name VIRTUAL_PIN ON -to data_out[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to out_valid
+set_instance_assignment -name VIRTUAL_PIN ON -to out_bytes[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to out_last
+set_instance_assignment -name VIRTUAL_PIN ON -to tag_out[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to done
+set_instance_assignment -name VIRTUAL_PIN ON -to auth_ok
+set_location_assignment PIN_AF14 -to clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"
